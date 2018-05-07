@@ -9,8 +9,13 @@ A deck is built based on the different characteristics of the cards available to
 
 The process of building a deck asks from the player to know the game mechanics and a lot of cards. Recommendation systems may have a role to play in this context. One idea is to build an engine to suggest cards to the player based on cards usually played with the cards that he has selected.
 
-## How recommendations are working
-Recommendations can come from different approaches. All approaches may be not meaningful for a particular context.
-In this project, I have tried to build recommendations based on:
+## Which recommendations are we talking about ?
+Recommendations can come from different approaches. Recommendations can be based on different information (previous visits, item ratings, ...) and can be processed by different algorithms. All approaches and data may be not meaningful for a particular context.
+
+In this project, the recommendations are based mainly on two information: 
+  - The content of the card
+  - If a card appears in a deck
+
+The following algorithms were implemented to try getting interesting card recommendations:
   - Content of a card through a Language Semantic Analysis approach
-  - Frequency of apparition of a card with other cards. On this subject, I tried an approach through Association Rules and another one through Collaborative Filtering.
+  - Frequency of apparition of a card with other cards. Two different approaches: Association Rules and Collaborative Filtering.
