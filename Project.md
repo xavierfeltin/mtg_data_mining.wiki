@@ -1,0 +1,10 @@
+# [Recommendation system](https://github.com/xavierfeltin/mtg_data_mining/wiki/Recommendation-system) and [Magic the gathering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Magic-the-gathering)
+## Why this project ?
+I am learning [data mining](https://en.wikipedia.org/wiki/Data_mining) approaches. To practice and to have some fun, I decided to apply them to the card based game Magic the gathering. The objective is to realize a recommendation engine for helping users to build their card decks.
+
+## How recommendations can be of use in Magic environment
+Since 1993, this game has published around 19 000 cards across different editions. This game is played by thousands of players and a lot of tournaments are occuring on a regularly basis.
+
+A deck is built based on the different characteristics of the cards available to the player. A player is looking for selecting 60 cards that have synergies between them in order to build interesting combinations during games.
+
+The process of building a deck asks of the player to know the game mechanics and a lot of cards. Recommendation systems may have a role to play in this context. One idea is to build an engine to suggest cards to the player based on cards usually played with the cards that he has selected.
