@@ -1,0 +1,2 @@
+# [Recommendation system](https://en.wikipedia.org/wiki/Recommender_system)
+A recommendation system suggests new items that can interest a user based on his preferences. For example, recommandation systems are used by Netflix or Amazon to suggest you new movies or products that you can be interested in based on your previous visits.
