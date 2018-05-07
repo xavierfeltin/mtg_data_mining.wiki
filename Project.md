@@ -17,5 +17,5 @@ In this project, the recommendations are based mainly on two information:
   - If a card appears in a deck
 
 The following algorithms were implemented to try getting interesting card recommendations:
-  - Content of a card through a Language Semantic Analysis approach
-  - Frequency of apparition of a card with other cards. Two different approaches: Association Rules and Collaborative Filtering.
+  - Language Semantic Analysis approach using the card's content
+  - Association rules and Collaborative Filtering using the frequency of apparition of a card with other cards
