@@ -1,5 +1,5 @@
 # Magic the Gathering: recommendation sytem
-  - Magic The Gathering
+  - [Magic the gathering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Magic-the-gathering)
   - Recommendation system
   - the project: recommendation system and Magic the Gathering
   - Approaches
