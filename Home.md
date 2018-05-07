@@ -1,4 +1,4 @@
-# Magic the Gathering: recommendation sytem
+# Magic the Gathering: recommendation system
   - [Magic the gathering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Magic-the-gathering)
   - [Recommendation system](https://github.com/xavierfeltin/mtg_data_mining/wiki/Recommendation-system)
   - [Recommendation system and Magic the Gathering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Project)
