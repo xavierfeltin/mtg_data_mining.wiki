@@ -8,3 +8,9 @@ Since 1993, this game has published around 19 000 cards across different edition
 A deck is built based on the different characteristics of the cards available to the player. A player is looking for selecting 60 cards that have synergies between them in order to build interesting combinations during games.
 
 The process of building a deck asks from the player to know the game mechanics and a lot of cards. Recommendation systems may have a role to play in this context. One idea is to build an engine to suggest cards to the player based on cards usually played with the cards that he has selected.
+
+## How recommendations are working
+Recommendations can come from different approaches. All approaches may be not meaningful for a particular context.
+In this project, I have tried to build recommendations based on:
+  - Content of a card through a Language Semantic Analysis approach
+  - Frequency of apparition of a card with other cards. On this subject, I tried an approach through Association Rules and another one through Collaborative Filtering.
