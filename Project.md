@@ -17,5 +17,5 @@ In this project, the recommendations are based mainly on two information:
   - If a card appears in a deck
 
 The following algorithms were implemented to try getting interesting card recommendations:
-  - Language Semantic Analysis approach using the card's content
-  - Association rules and Collaborative Filtering using the frequency of apparition of a card with other cards
+  - [Language Semantic Analysis](https://github.com/xavierfeltin/mtg_data_mining/wiki/Language-Semantic-Analysis) approach using the card's content
+  - [Association Rules](https://github.com/xavierfeltin/mtg_data_mining/wiki/Association-Rules) and [Collaborative Filtering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Collaborative-Filtering) using the frequency of apparition of a card with other cards
