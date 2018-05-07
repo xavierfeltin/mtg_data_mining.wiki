@@ -8,6 +8,7 @@ In this project, the documents will be Magic cards. A card has several informati
   - Types
   - Effects in game
   - Descriptive text
+  - Attack / Defense score
   - Artist
 
 ![](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/magic_card_structure.png)
