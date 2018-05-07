@@ -13,7 +13,7 @@ The process of building a deck asks from the player to know the game mechanics a
 Recommendations can come from different approaches. Recommendations can be based on different information (previous visits, item ratings, ...) and can be processed by different algorithms. All approaches and data may be not meaningful for a particular context.
 
 In this project, the recommendations are based mainly on two information: 
-  - The content of the card
+  - The content of a card
   - If a card appears in a deck
 
 The following algorithms were implemented to try getting interesting card recommendations:
