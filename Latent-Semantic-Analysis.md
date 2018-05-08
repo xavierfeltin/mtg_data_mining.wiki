@@ -61,7 +61,9 @@ To apply the bag of words model, some pre-processing needs to be done:
 
 ### Encoding
 The words from the text of all Magic cards are capitalized inside a set called vocabulary.
+
 The encoding consists to reduce the dimension of the text into X clusters (here 50) based on the common vocabulary. To do so, the [Truncate SVD](http://scikit-learn.org/stable/modules/generated/sklearn.decomposition.TruncatedSVD.html) (singular value decomposition) model is used.
+
 The resulting vector containing the 50 descriptors is finally normalized to ensure that the similarity score will be later no greater than 1.0.
 
 ## Webography
