@@ -19,11 +19,33 @@ All the information on a card may not be interesting. To recommend card for buil
 To build its deck, an user is more interested for example to know if the recommended cards have similar effects, same types or identical cost as the cards he has already selected.
 
 ### Title
+The title may seem an interesting information to work with. However, cards titles need to sound fantastic, heroic, ...
+A piece of the title can sometimes refer to a family of card but most of the time it is not. Finally, to avoid introducing more text that does not bring misleading information, the title is not used in this approach.
+
+### Types / Subtypes
+The types and the subtypes of a card are categories. These categories can have special rules applied to them or can regroup a set of cards together. These types are usually used in the game effects to apply common effects.
+
+This data is well codified in Magic. It brings a lot of information and two cards sharing some common types will have a higher score of similarity.
+
 ### Cost
-### Game effect
+The cost is defined by two data. The first one is the [mana color](https://magic.wizards.com/en/articles/archive/lo/basics-mana-2014-08-18). The second one is the quantity of mana to pay. The information here is pretty well codified. There may be some subtilities such as 'X' meaning the player can pay an indefinite amount.
+
+Cost is an important information to integrate. It is codified (so short) and it is very meaningful for a player. A player may search cards with the same color, or equivalent price to pay.
+
 ### Attack / Defense
+The same as the Cost. It is a well [codified score](https://magic.wizards.com/en/gameplay/how-to-play). All the cards does not have this information. Meaning, cards with this field filled will have more in common between them than with a card without this field.
+
+### Game effect
+This part is the biggest and the more heteregenous part. Usually it takes the form of a bloc of text decribing special effects applying on the game.
+
+Hopefully, there are some key words that have been introduced overtime. These keywords refers to specific rules avoiding as such to write everything on the card. These keywords are really well codified and if two cards share a same keyword, their similarity score should be higher.
+
+The game effect can provide as well special Attack / Defense information (ex: +1/+1). As seen before, they are well coded information. So two cards indicating this kind of pattern should have a higher score.
+
+There are others patterns that may have an influence on the similarity score (rules applying to a specific family of card, mention of a card's title, special rules using mana, ...). 
+
+However, since it is a bloc of text there are lot of words that may be less meaningful for us, such as articles, punctuation, ... But in this kind of game, it is important to stay careful because a simple word can change everything about a rule.
 
 ## Webography
   - http://www.datascienceassn.org/sites/default/files/users/user1/lsa_presentation_final.pdf
   - https://machinelearningmastery.com/clean-text-machine-learning-python/
-
