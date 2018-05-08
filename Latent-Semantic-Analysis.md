@@ -66,6 +66,12 @@ The encoding consists to reduce the dimension of the text into X clusters (here 
 
 The resulting vector containing the 50 descriptors is finally normalized to ensure that the similarity score will be later no greater than 1.0.
 
+This encoding is valid for a given vocabulary. Meaning if new cards are added (ex: new Magic extension), the common vocabulary will change and so the encoding has be performed again over all existing cards.
+
+## Results
+
+
+
 ## Webography
   - http://www.datascienceassn.org/sites/default/files/users/user1/lsa_presentation_final.pdf
   - https://machinelearningmastery.com/clean-text-machine-learning-python/
