@@ -46,6 +46,18 @@ There are others patterns that may have an influence on the similarity score (ru
 
 However, since it is a bloc of text there are lot of words that may be less meaningful for us, such as articles, punctuation, ... But in this kind of game, it is important to stay careful because a simple word can change everything about a rule.
 
+## Global approach
+### Principle
+The idea behind LSA is to encode the text into a vector of descriptors. A descriptor is a float value.
+Then these vectors are multiplied two by two. A score of 1.0 means the two vectors are the same, as such the two texts is the same.
+
+### Generate and clean the text
+The text that will be encoded is the concatenation of different piece of informations from a card: the cost, the types and subtypes, the game effect and the attack/defense score when available. 
+
+The text is not encoded as such. It needs to be pre-processed first. 
+  - First step, it is to remove all specific formatting applied to the text. For example, from the Magic cards Json used in this project, mana color are encoded with {} characters ({G} for Green). The G letter can be kept as such but the curly braces are cumbersome.
+  - Second step, all the words are isolated one from the others. It is called [tokenization](https://en.wikipedia.org/wiki/Lexical_analysis#Tokenization). It is one of many approaches possible for LSA. For a first, it is a pretty straightforward approach. The main drawback is the lost of sentence structures. Since Magic is based a lot on keywords and the concatenated text remains relatively short, sentence structures have a less impact than in full redacted press articles.
+
 ## Webography
   - http://www.datascienceassn.org/sites/default/files/users/user1/lsa_presentation_final.pdf
   - https://machinelearningmastery.com/clean-text-machine-learning-python/
