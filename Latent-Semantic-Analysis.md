@@ -59,6 +59,11 @@ To apply the bag of words model, some pre-processing needs to be done:
   - Second step, all the words are isolated one from the others. It is called [tokenization](https://en.wikipedia.org/wiki/Lexical_analysis#Tokenization). It is one of many approaches possible for LSA. For a first, it is a pretty straightforward approach. The main drawback is the lost of sentence structures. Since Magic is based a lot on keywords and the concatenated text remains relatively short, sentence structures have a less impact than in full redacted press articles.
   - Third step, stop words and punctuations are removed since there is no longer a sentence structure. The remaining words are stemmed. All affixes are removed from the word (plural form, past form, ...).
 
+### Encoding
+The words from the text of all Magic cards are capitalized inside a set called vocabulary.
+The encoding consists to reduce the dimension of the text into X clusters (here 50) based on the common vocabulary. To do so, the [Truncate SVD](http://scikit-learn.org/stable/modules/generated/sklearn.decomposition.TruncatedSVD.html) (singular value decomposition) model is used.
+The resulting vector containing the 50 descriptors is finally normalized to ensure that the similarity score will be later no greater than 1.0.
+
 ## Webography
   - http://www.datascienceassn.org/sites/default/files/users/user1/lsa_presentation_final.pdf
   - https://machinelearningmastery.com/clean-text-machine-learning-python/
