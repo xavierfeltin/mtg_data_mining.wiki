@@ -3,9 +3,10 @@
   - [Recommendation system](https://github.com/xavierfeltin/mtg_data_mining/wiki/Recommendation-system)
   - [Recommendation system and Magic the Gathering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Project)
   - Approaches
-    - [Latent Semantic Analysis](https://github.com/xavierfeltin/mtg_data_mining/wiki/Latent-Semantic-Analysis)
-    - [Association Rules](https://github.com/xavierfeltin/mtg_data_mining/wiki/Association-Rules)
-    - [Collaborative Filtering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Collaborative-Filtering)
+    - Based on cards content: [Latent Semantic Analysis](https://github.com/xavierfeltin/mtg_data_mining/wiki/Latent-Semantic-Analysis)
+    - Based on cards selection: 
+      - [Association Rules](https://github.com/xavierfeltin/mtg_data_mining/wiki/Association-Rules)
+      - [Collaborative Filtering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Collaborative-Filtering)
   - Status and results
 
 Thanks to [MTGDecks](http://mtgdecks.net) to provide decks data that I can use for testing purposes.
