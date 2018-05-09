@@ -17,6 +17,6 @@ The main differences between approaches are concerning usually:
   - A rule format (small left hand side, big left hand side, ...)
 
 The following approaches have been implemented to find frequent items:
-  - A Priori (very common approach, very straightforward)
-  - FPGrowth (very common approach, using a tree with common nodes to reduce memory usage to find frequent items)
-  - GenClose (based on generators to generate frequent items. The use of generators reduce the memory usage and they are useful to generate association rules in a second step)
+  - [A Priori](https://en.wikipedia.org/wiki/Apriori_algorithm) (very common approach, very straightforward)
+  - [FPGrowth](https://fr.slideshare.net/dustushishu/data-mining-fp-growth)(very common approach, using a tree with common nodes to reduce memory usage to find frequent items)
+  - [GenClose](https://github.com/xavierfeltin/mtg_data_mining/blob/master/bibliography/association_rules/GENCLOSE_2013_AnApproachForMiningConcurClosedSetGenerator.pdf) (based on generators to generate frequent items. The use of generators reduce the memory usage and they are useful to generate association rules in a second step)
