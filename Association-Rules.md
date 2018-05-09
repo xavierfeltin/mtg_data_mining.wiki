@@ -32,9 +32,10 @@ The main differences between approaches are concerning usually:
 
 The following approaches have been implemented to generate association rules:
   - [A Priori](https://en.wikipedia.org/wiki/Apriori_algorithm)
-  - [Algorithms](https://github.com/xavierfeltin/mtg_data_mining/tree/master/bibliography/association_rules) based on generators from the work of [Ahn Tran](https://www.researchgate.net/profile/Anh_Tran12) and [Tin Truong](https://www.researchgate.net/profile/Tin_Truong) from the university of Dalat:
-    - MinMax (generate rules with a minimum left side and a maximum right side)
-    - MinMin (generate rules with a minimum left side and a minimum right side)
-    - With constraints on items (generate rules within a set of predetermined items)
+  - Algorithms based on generators from the work of [Ahn Tran](https://www.researchgate.net/profile/Anh_Tran12) and [Tin Truong](https://www.researchgate.net/profile/Tin_Truong) from the university of Dalat:
+    - [MinMax](https://www.researchgate.net/publication/238720788_Structure_of_Set_of_Association_Rules_Based_on_Concept_Lattice) (generate rules with a minimum left side and a maximum right side)
+    - [MinMin](https://www.researchgate.net/publication/261319771) (generate rules with a minimum left side and a minimum right side)
+    - [Minimals](https://www.researchgate.net/publication/274565606_Structures_of_frequent_itemsets_and_classifying_structures_of_association_rule_set_by_order_relations) (generate basic rules and deduced all the rules from them)
+    - [With constraint on items]( https://link.springer.com/article/10.1007/s40595-017-0096-2) (generate rules within a set of predetermined items)
 
  
