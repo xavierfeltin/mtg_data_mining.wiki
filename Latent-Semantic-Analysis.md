@@ -6,6 +6,7 @@ In this project, the documents will be Magic cards. A card has several informati
   - Title
   - Cost
   - Types
+  - Extension
   - Effects in game
   - Descriptive text
   - Attack / Defense score
@@ -26,6 +27,9 @@ A piece of the title can sometimes refer to a family of card but most of the tim
 The types and the subtypes of a card are categories. These categories can have special rules applied to them or can regroup a set of cards together. These types are usually used in the game effects to apply common effects.
 
 This data is well codified in Magic. It brings a lot of information and two cards sharing some common types will have a higher score of similarity.
+
+### Extension
+To avoid to group too much cards from a same extension together, the extension is not taken into account.
 
 ### Cost
 The cost is defined by two data. The first one is the [mana color](https://magic.wizards.com/en/articles/archive/lo/basics-mana-2014-08-18). The second one is the quantity of mana to pay. The information here is pretty well codified. There may be some subtilities such as 'X' meaning the player can pay an indefinite amount.
@@ -69,17 +73,23 @@ The resulting vector containing the 50 descriptors is finally normalized to ensu
 This encoding is valid for a given vocabulary. Meaning if new cards are added (ex: new Magic extension), the common vocabulary will change and so the encoding has be performed again over all existing cards.
 
 ## Results
-First example, two cards sharing 96% of similarity. The cards are from different colors (White and Red) but their cost to be played and their effects are really similar (special rule and attacke / defense score):
+First example, two cards sharing 96% of similarity. The cards are from different colors (White and Red) but their cost with incolor mana to be played and their effects are really similar (special rule and attacke / defense score):
 ![Example 1](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/magic_card_lsa_similarity_example_1.png)
 
-Second example, two cards sharing 87% of similarity. The cards are from the same color (White) and the same type (bird). The difference is coming from the field of application of the special rule (all creatures versus a specific creature) and the difference of Attack/Defense.
+Second example, two cards sharing 87% of similarity. The cards needs both one white mana and are the same type (bird). The difference is coming from the field of application of the special rule (all creatures versus a specific creature) and the difference of Attack/Defense.
 ![Example 2](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/magic_card_lsa_similarity_example_2.png)
 
 Last example, two cards with 86% of similarity. The cards are different types (Land versus Artifact) and their cost is different. Their similarity is coming from their rules effects on discarding and getting new cards. The bag of words approach does not take into account the order in which words appear in a card. It lets the possibility to find similarities even if the effects do not appear in the same order.
 ![Example 3](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/magic_card_lsa_similarity_example_3.png)
 
 ## Conclusion
+LSA allows to identitfy similar cards based on their content. However, Magic players will have a hard time to use these raw results since cards from different colors, types, ... are put together as long as their content is similar.
 
+To be useful to Magic players additional filters are needed. These filters have for role to reduce the set of considered cards only to the ones meaningful to the player.
+
+For example, a player wishing to create a deck based only on red sorcery cards will not be interested in similar cards using blue mana or red creature cards. The filters on the search user interface will be there to constraint the results only to red sorcery cards even if they are not the most similar.
+
+LSA is based only on the content. Information about if a card is usually played with another card are not taken into account. As such, LSA should be used to suggest alternative cards to a particular card. It will help the player to discover new cards that may replace the ones that he usually plays.
 
 ## Webography
   - http://www.datascienceassn.org/sites/default/files/users/user1/lsa_presentation_final.pdf
