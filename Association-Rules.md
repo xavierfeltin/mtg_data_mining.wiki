@@ -7,8 +7,22 @@ Example: A + B ---> C, if the user has choosen A and B, he will probably choose 
 # In Magic ?
 In a Magic context, a deck will be assimilated to a transaction and a card to an item. The objective is to find rules to help to choose the new card depending of the ones already selected.
 
-# Approaches
+# Approach
+## Step 1: find frequent items
 The different approaches are working with frequent items. Frequent items are simply items (or set of items) appearing often enough to be considered to determine new rules. This frequency thresold is determined by developers. A smaller frequency will induce more rules since the algorithm will consider more frequent items.
+
+The main differences between approaches are concerning usually:
+  - The memory required
+  - The processing time
+
+The following approaches have been implemented to find frequent items:
+  - [A Priori](https://en.wikipedia.org/wiki/Apriori_algorithm) (very common approach, very straightforward)
+  - [FPGrowth](https://fr.slideshare.net/dustushishu/data-mining-fp-growth)(very common approach, using a tree with common nodes to reduce memory usage to find frequent items)
+  - [GenClose](https://github.com/xavierfeltin/mtg_data_mining/blob/master/bibliography/association_rules/GENCLOSE_2013_AnApproachForMiningConcurClosedSetGenerator.pdf) (based on generators to generate frequent items. The use of generators reduce the memory usage and they are useful to generate association rules in a second step)
+
+## Step 2: discover and generate association rules
+Once the frequent items are found (or their generators), it is possible to build association rules.
+All the association rules are not interesting. Statistic [indicators](https://en.wikipedia.org/wiki/Association_rule_learning#Useful_Concepts) can be processed to determine if we can have enough condifence into a rule to use it.
 
 The main differences between approaches are concerning usually:
   - The memory required
@@ -16,7 +30,11 @@ The main differences between approaches are concerning usually:
   - The unicity of each rule
   - A rule format (small left hand side, big left hand side, ...)
 
-The following approaches have been implemented to find frequent items:
-  - [A Priori](https://en.wikipedia.org/wiki/Apriori_algorithm) (very common approach, very straightforward)
-  - [FPGrowth](https://fr.slideshare.net/dustushishu/data-mining-fp-growth)(very common approach, using a tree with common nodes to reduce memory usage to find frequent items)
-  - [GenClose](https://github.com/xavierfeltin/mtg_data_mining/blob/master/bibliography/association_rules/GENCLOSE_2013_AnApproachForMiningConcurClosedSetGenerator.pdf) (based on generators to generate frequent items. The use of generators reduce the memory usage and they are useful to generate association rules in a second step)
+The following approaches have been implemented to generate association rules:
+  - [A Priori](https://en.wikipedia.org/wiki/Apriori_algorithm)
+  - [Algorithms](https://github.com/xavierfeltin/mtg_data_mining/tree/master/bibliography/association_rules) based on generators from the work of [Ahn Tran](https://www.researchgate.net/profile/Anh_Tran12) and [Tin Truong](https://www.researchgate.net/profile/Tin_Truong) from the university of Dalat:
+    - MinMax (generate rules with a minimum left side and a maximum right side)
+    - MinMin (generate rules with a minimum left side and a minimum right side)
+    - With constraints on items (generate rules within a set of predetermined items)
+
+ 
