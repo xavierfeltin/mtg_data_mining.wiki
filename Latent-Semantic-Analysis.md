@@ -75,6 +75,12 @@ First example, two cards sharing 96% of similarity. The cards are from different
 Second example, two cards sharing 87% of similarity. The cards are from the same color (White) and the same type (bird). The difference is coming from the field of application of the special rule (all creatures versus a specific creature) and the difference of Attack/Defense.
 ![Example 2](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/magic_card_lsa_similarity_example_2.png)
 
+Last example, two cards with 86% of similarity. The cards are different types (Land versus Artifact) and their cost is different. Their similarity is coming from their rules effects on discarding and getting new cards. The bag of words approach does not take into account the order in which words appear in a card. It lets the possibility to find similarities even if the effects do not appear in the same order.
+![Example 3](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/magic_card_lsa_similarity_example_3.png)
+
+## Conclusion
+
+
 ## Webography
   - http://www.datascienceassn.org/sites/default/files/users/user1/lsa_presentation_final.pdf
   - https://machinelearningmastery.com/clean-text-machine-learning-python/
