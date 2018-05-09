@@ -38,4 +38,15 @@ The following approaches have been implemented to generate association rules:
     - [Minimals](https://www.researchgate.net/publication/274565606_Structures_of_frequent_itemsets_and_classifying_structures_of_association_rule_set_by_order_relations) (generate basic rules and deduced all the rules from them)
     - [With constraint on items]( https://link.springer.com/article/10.1007/s40595-017-0096-2) (generate rules within a set of predetermined items)
 
- 
+The algorithms based on generators are more complex to understand but they limit redundancy between the rules. They are faster than A Priori.
+
+#Results
+These methods generates association rules of cards from the decks in the database. They are able to generate this kind of rules:
+CardA + CardB + CardC ---> CardD + CardE + CardF
+
+#Limitations and complexity
+##Card repartition among several decks
+##Computing time
+##Quantity and quality of association rules
+
+#Conclusion
