@@ -40,13 +40,13 @@ The following approaches have been implemented to generate association rules:
 
 The algorithms based on generators are more complex to understand but they limit redundancy between the rules. They are faster than A Priori.
 
-#Results
+# Results
 These methods generates association rules of cards from the decks in the database. They are able to generate this kind of rules:
 CardA + CardB + CardC ---> CardD + CardE + CardF
 
-#Limitations and complexity
-##Card repartition among several decks
-##Computing time
-##Quantity and quality of association rules
+# Limitations and complexity
+## Card repartition among several decks
+## Computing time
+## Quantity and quality of association rules
 
-#Conclusion
+# Conclusion
