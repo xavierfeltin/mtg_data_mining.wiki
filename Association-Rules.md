@@ -4,9 +4,6 @@ Association rules are a field of study on their own. A lot of research are done 
 This family of algorithms determines relations between set of items depending of their frequencies in the transactions of the database. It is a statistic approach.
 Example: A + B ---> C, if the user has choosen A and B, he will probably choose C as well.
 
-# In Magic ?
-In a Magic context, a deck will be assimilated to a transaction and a card to an item. The objective is to find rules to help to choose the new card depending of the ones already selected.
-
 # Approach
 ## Step 1: find frequent items
 The different approaches are working with frequent items. Frequent items are simply items (or set of items) appearing often enough to be considered to determine new rules. This frequency thresold is determined by developers. A smaller frequency will induce more rules since the algorithm will consider more frequent items.
@@ -39,6 +36,9 @@ The following approaches have been implemented to generate association rules:
     - [With constraint on items]( https://link.springer.com/article/10.1007/s40595-017-0096-2) (generate rules within a set of predetermined items)
 
 The algorithms based on generators are more complex to understand but they limit redundancy between the rules. They are faster than A Priori.
+
+# In Magic ?
+In a Magic context, a deck will be assimilated to a transaction and a card to an item. The objective is to find rules to help to choose the new card depending of the ones already selected.
 
 # Results
 These methods generates association rules of cards from the decks in the database. They are able to generate this kind of rules:
