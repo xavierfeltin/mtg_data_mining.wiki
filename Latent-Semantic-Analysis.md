@@ -69,10 +69,10 @@ The resulting vector containing the 50 descriptors is finally normalized to ensu
 This encoding is valid for a given vocabulary. Meaning if new cards are added (ex: new Magic extension), the common vocabulary will change and so the encoding has be performed again over all existing cards.
 
 ## Results
-First example, two cards sharing 96% of similarity. The cards are from different colors (White and Red) but their cost to be played and their effects are really similar:
+First example, two cards sharing 96% of similarity. The cards are from different colors (White and Red) but their cost to be played and their effects are really similar (special rule and attacke / defense score):
 ![Example 1](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/magic_card_lsa_similarity_example_1.png)
 
-Second example, two cards sharing 87% of similarity. The cards are from the same color (White) and the same type (bird).
+Second example, two cards sharing 87% of similarity. The cards are from the same color (White) and the same type (bird). The difference is coming from the field of application of the special rule (all creatures versus a specific creature) and the difference of Attack/Defense.
 ![Example 2](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/magic_card_lsa_similarity_example_2.png)
 
 ## Webography
