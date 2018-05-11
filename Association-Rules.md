@@ -41,8 +41,15 @@ The algorithms based on generators are more complex to understand but they limit
 In a Magic context, a deck will be assimilated to a transaction and a card to an item. The objective is to find rules to help to choose the new card depending of the ones already selected.
 
 # Results
-These methods generates association rules of cards from the decks in the database. They are able to generate this kind of rules:
-CardA + CardB + CardC ---> CardD + CardE + CardF
+These methods generates rules based on the association of cards in the database's decks.
+
+For example, this is a rule with:
+  - A support of 0.05 (the right hand side of the rule appears in 5% of the decks)
+  - A confidence of 0.78 (when the right hand side cards appears, 78% of time they are combined with the left hand side) :
+![Example 1](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/magic_card_association_rule_example_1.png)
+
+Another example, the generated rule contains more cards on the left and on the right side. The rule has a supportof 0.06 and a confidence of 0.98:
+![Example 2](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/magic_card_association_rule_example_2.png)
 
 # Limitations and complexity
 ## Card repartition among several decks
