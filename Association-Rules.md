@@ -64,7 +64,7 @@ In this database, 1400 cards are present only in 10% of the available decks. Onl
 
 A few cards are often selected for a particular decks colors. They are like the frame of a house. But the remaining cards, the interesting ones, can be very different from a deck to another depending of extensions used, current meta-game, player preference, cards available, ...
 
-This particularity requires to set a very low support in order to extract rules linked to these cards of interest. A low support implies a lot of processing for first finding the frequent itemsets then second generating the rules. In a production environment, this is troublesome. A webmaster may want to get external ressources (like [AWS](https://en.wikipedia.org/wiki/Amazon_Web_Services), ...)
+This particularity requires to set a very low support (between 0.01 and 0.05) in order to extract rules linked to these cards of interest. A low support implies a lot of processing for first finding the frequent itemsets then second generating the rules. In a production environment, this is troublesome. A webmaster may want to get external ressources (like [AWS](https://en.wikipedia.org/wiki/Amazon_Web_Services), ...)
 
 ## Quantity and quality of association rules
 
