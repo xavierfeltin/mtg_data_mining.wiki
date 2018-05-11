@@ -55,7 +55,9 @@ Another example, the generated rule contains more cards on the left and on the r
 Despite being attractive, approaches based on association rules have many pitfalls. Below some of them met during this particular project. 
 
 ## Card repartition among several decks
-The repartition of cards in Magic the Gathering does not synergize really well with Association Rules. Association Rules are based on frequent items. To be frequent an item (or a set of items) need to be present a certain number of times across the records of the database. In the Magic world, most of the cards are seldom present across several deck. Here a graph of cards repartition across the deck database (around 2 500 decks matching 2 400 cards given by [MTGDecks](https://mtgdecks.net/)).
+The repartition of cards in Magic the Gathering does not synergize really well with Association Rules. Association Rules are based on frequent items. To be frequent an item (or a set of items) need to be present a certain number of times across the records of the database. 
+
+In the Magic world, most of the cards are seldom present across several deck. Here a graph of cards repartition across the deck database (around 2 500 decks matching 2 400 cards given by [MTGDecks](https://mtgdecks.net/)).
 ![Card repartition](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/card_repartition_in_decks.png)
 
 
