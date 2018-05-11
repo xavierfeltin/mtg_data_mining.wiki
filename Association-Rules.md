@@ -72,7 +72,7 @@ Association rules approaches tend to generate a lot of rules (more than hundred 
 It is particular true in a Magic's decks building context. Indeed, a deck can be considered to have a numerous items (40-100 cards by deck) and the support of most of cards is very low (less than 10%).  
 
 These two specifities implies: 
-  - The presence of many frequent itemsets with a big number of items (all low frequent items are grouped around the samae support)
+  - The presence of many frequent itemsets with a big number of items (all low frequent items are grouped around the same support)
   - Rules with a lot of items present on the left and/or the right side
 
 Algorithms generating rules (espcially the ones from Dalat university) generates unique basic rules with a set of items deduced from the frequent itemsets (more exactly their generators) found in the database. From these basic rules, all consequent rules are deduced by swapping side the different items and by making sure there are no duplicates. 
@@ -81,5 +81,7 @@ With rules containing sometimes 20 to 40 items, the number of permutations for e
 As such, the number of the rules and their size (number of items) make them difficult to use. Long rules are not meaningful for a final user. Rules need to stay compact to bring meaningful information.
 
 ## Turnarounds
+### Limit the number of frequent itemsets
+### Limit the number and length of rules
 
 # Conclusion
