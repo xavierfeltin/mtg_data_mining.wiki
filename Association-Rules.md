@@ -55,11 +55,16 @@ Another example, the generated rule contains more cards on the left and on the r
 Despite being attractive, approaches based on association rules have many pitfalls. Below some of them met during this particular project. 
 
 ## Card repartition among several decks
-The repartition of cards in Magic the Gathering does not synergize really well with Association Rules. Association Rules are based on frequent items. To be frequent an item (or a set of items) need to be present a certain number of times across the records of the database. 
+The repartition of cards in Magic the Gathering does not synergize really well with Association Rules. Association Rules are based on frequent items. To be frequent an item (or a set of items) need to be present a certain number of times across the records of the database (its support). 
 
 In the Magic world, most of the cards are seldom present across several deck. Here a graph of cards repartition across the deck database (around 2 500 decks matching 2 400 cards given by [MTGDecks](https://mtgdecks.net/)).
 ![Card repartition](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/card_repartition_in_decks.png)
 
+In this database, 1400 cards are present only in 10% of the available decks. Only a few cards (around 30, maybe less) are present in more than 30% of the decks. This particularity is due to the depth of Magic with more than 19 000 published cards.
+
+A few cards are often selected for a particular decks colors. They are like the frame of a house. But the remaining cards, the interesting ones, can be very different from a deck to another depending of extensions used, current meta-game, player preference, cards available, ...
+
+This particularity requires to set a very low support in order to extract rules linked to these cards of interest. A low support implies a lot of processing for first finding the frequent itemsets then second generating the rules. In a production environment, this is troublesome. A webmaster may want to get external ressources (like [AWS](https://en.wikipedia.org/wiki/Amazon_Web_Services), ...)
 
 ## Quantity and quality of association rules
 
