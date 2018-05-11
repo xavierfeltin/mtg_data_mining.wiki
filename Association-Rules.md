@@ -67,6 +67,11 @@ A few cards are often selected for a particular decks colors. They are like the 
 This particularity requires to set a very low support (between 0.01 and 0.05) in order to extract rules linked to these cards of interest. A low support implies a lot of processing for first finding the frequent itemsets then second generating the rules. In a production environment, this is troublesome. A webmaster may want to get external ressources (like [AWS](https://en.wikipedia.org/wiki/Amazon_Web_Services), ...)
 
 ## Quantity and quality of association rules
+Association rules approaches tend to generate a lot of rules (more than hundred of thousands). 
+
+This is particular true in a Magic's decks building context. Indeed, a deck can be considered to have a numerous items (40-100 cards by deck) and the support of most of cards is very low (less than 10%).  
+
+
 
 ## Turnarounds
 
