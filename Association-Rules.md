@@ -82,6 +82,20 @@ As such, the number of the rules and their size (number of items) make them diff
 
 ## Turnarounds
 ### Limit the number of frequent itemsets
+One way to limit the number of frequent itemsets is to define a range on support instead of only a minimum value. This will avoid including high frequency items.
+
+High frequency items are the backbone of your deck but it is the low frequency items that are really containing the player experience.  
+
+Sadly, there may be interactions between high frequency and low frequency items. To do so, will cause to lose these interections when generating the association rules.
+
+However, this turnaround is delicate to configure due to the data that are really concentrate around a small range of support values.
+
 ### Limit the number and length of rules
+To limit the number of rules, as for the frequent itemsets, there is the possibility to set a range for support and a range for the confidence. On Magic, players are looking for interactions between cards with a low support but with a high confidence (if a card is present it is often played with another card). A range of support between like [0.01, 0.05] and a confidence of [0.8, 0.9] can be a beginning.
+
+Length of rules is harder to implement. Some algorithms from Dalat university like minMax, minMin, maxMin generates rules considering the minimum or the maximum itemsets on the left or on the right side. These algorithms depending of the frequent itemsets may still generate long rules.
+
+A more extreme solution is to force a maximum length on association rules. For example, no more than three items on the left and no more than two on the right side. This solution requires to think about Magic meta-game. The power of association rules is to make appear interactions between several cards. What a player dream to see is:
+
 
 # Conclusion
