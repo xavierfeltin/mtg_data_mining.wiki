@@ -95,7 +95,7 @@ To limit the number of rules, as for the frequent itemsets, there is the possibi
 
 Length of rules is harder to implement. Some algorithms from Dalat university like minMax, minMin, maxMin generates rules considering the minimum or the maximum itemsets on the left or on the right side. These algorithms depending of the frequent itemsets may still generate long rules.
 
-A more extreme solution is to force a maximum length on association rules. For example, no more than three items on the left and no more than two on the right side. This solution requires to think about Magic meta-game. The power of association rules is to make appear interactions between several cards. What a player dream to see is:
+A more extreme solution is to force a maximum length on association rules (should be done with A Priori algorithm easier to adapt). For example, no more than three items on the left and no more than two on the right side. This solution requires to think about Magic meta-game. The power of association rules is to make appear interactions between several cards. What a player dream to see is:
 
 
 # Conclusion
