@@ -104,3 +104,39 @@ Another example, the generated rule contains more cards on the left and on the r
 Association rules method looks like a promising approach. APriori and FPGrowth are well documented algorithms so it is not difficult to start generating rules on a small database. When the database is growing, the processing time and the number of rules tend to explode.
  
 Moreover, how to exploit rules in a recommendation system for helping to build Magic decks is less obvious. The length of rules and their numbers are making this approach difficult to exploit. At the moment, it still remains to find the answer to these problems.
+
+# Webography
+Data-Mining:
+  - Machine Learning In Action, Peter Harrington, Manning, 2012
+  - http://www.borgelt.net
+
+Association rules:
+  - https://en.wikipedia.org/wiki/Lift_(data_mining)
+
+Apriori:
+  - http://aimotion.blogspot.fr/2013/01/machine-learning-and-data-mining.html
+  - https://www.kdnuggets.com/2016/04/association-rules-apriori-algorithm-tutorial.html
+  - http://data-mining.philippe-fournier-viger.com/how-to-auto-adjust-the-minimum-support-threshold-according-to-the-data-size/
+
+FPGrowth:
+    - http://blog.khaledtannir.net/2012/07/lalgorithme-fp-growth-les-bases-13/
+    - https://www.singularities.com/blog/2015/08/apriori-vs-fpgrowth-for-frequent-item-set-mining
+    - http://www.borgelt.net/doc/fpgrowth/fpgrowth.html
+
+Publications:
+  - [Pasquier, Nicolas & Bastide, Yves & Taouil, Rafik & Lakhal, Lotfi. (2001). Efficient Mining of Association Rules Using Closed Itemset Lattices. Information Systems. 24. 25-46. 10.1016/S0306-4379(99)00003-4. ](https://www.researchgate.net/publication/223625262_Efficient_Mining_of_Association_Rules_Using_Closed_Itemset_Lattices)
+  - [ Nicolas Pasquier, Rafik Taouil, Yves Bastide, Gerd Stumme, Lotfi Lakhal. Generating a condensed representation for association rules. Journal of Intelligent Information Systems, Springer Verlag, 2005, 24 (1), pp.29-60. 〈10.1007/s10844-005-0266-z〉. 〈hal-00363015〉](https://hal.archives-ouvertes.fr/hal-00363015)
+  - [Truong, Tin & Tran, Anh & Tran, Thong. (2010). Structure of Association Rule Set Based on Min-Min Basic Rules. 1-6. 10.1109/RIVF.2010.5633246. ](https://www.researchgate.net/publication/261319771_Structure_of_Association_Rule_Set_Based_on_Min-Min_Basic_Rules)
+  - [Tran, Anh & Duong, Hai & Truong, Tin & Le, Bac. (2011). Efficient Algorithms for Mining Frequent Itemsets with Constraint. Proceedings - 2011 3rd International Conference on Knowledge and Systems Engineering, KSE 2011. 19-25. 10.1109/KSE.2011.12. ](https://www.researchgate.net/publication/221460590_Efficient_Algorithms_for_Mining_Frequent_Itemsets_with_Constraint)
+  - [Tran, Anh & Truong, Tin & Le, Bac & Duong, Hai. (2012). Mining Association Rules Restricted on Constraint. 1-6. 10.1109/rivf.2012.6169825. ](https://www.researchgate.net/publication/261480001_Mining_Association_Rules_Restricted_on_Constraint)
+  - [Tran, Anh & Duong, Hai & Truong, Tin & Le, Bac. (2012). Mining Frequent Itemsets with Dualistic Constraints. 10.1007/978-3-642-32695-0_77. ](https://www.researchgate.net/publication/263772656_Mining_Frequent_Itemsets_with_Dualistic_Constraints)
+  - [Tran, Anh & Truong, Tin & Le, Bac. (2012). Structures of Association Rule Set. 361-370. 10.1007/978-3-642-28490-8_38. ](https://www.researchgate.net/publication/262347231_Structures_of_Association_Rule_Set)
+  - [Tran, Anh & Truong, Tin & Le, Bac. (2013). An Approach for Mining Concurrently Closed Itemsets and Generators. Studies in Computational Intelligence. 479. 355-366. 10.1007/978-3-319-00293-4_27.](https://www.researchgate.net/profile/Tin_Truong/publication/263772980_An_Approach_for_Mining_Concurrently_Closed_Itemsets_and_Generators/links/0f31753be196614319000000/An-Approach-for-Mining-Concurrently-Closed-Itemsets-and-Generators.pdf)
+  - [Tran, Anh & Truong, Tin & Le, Bac. (2013). An Approach for Mining Concurrently Closed Itemsets and Generators. Studies in Computational Intelligence. 479. 355-366. 10.1007/978-3-319-00293-4_27.](https://www.researchgate.net/publication/263772980_An_Approach_for_Mining_Concurrently_Closed_Itemsets_and_Generators)
+  - [Tran, Anh & Truong, Tin & Le, Bac. (2013). An Approach for Mining Association Rules Intersected with Constraint Itemsets. Advances in Intelligent Systems and Computing. 245. 351-363. 10.1007/978-3-319-02821-7_31. ](https://www.researchgate.net/publication/263773115_An_Approach_for_Mining_Association_Rules_Intersected_with_Constraint_Itemsets)
+  - [Tran, Anh & Truong, Tin & Le, Bac. (2014). Structures of frequent itemsets and classifying structures of association rule set by order relations. International Journal of Intelligent Information and Database Systems. 8. 295-323. 10.1504/IJIIDS.2014.068339.](https://www.researchgate.net/publication/274565606_Structures_of_frequent_itemsets_and_classifying_structures_of_association_rule_set_by_order_relations) 
+  - [Chandanan, A.K. & Shukla, Dr. Manoj. (2015). Removal of Duplicate Rules for Association Rule Mining from Multilevel Dataset. Procedia Computer Science. 45. 10.1016/j.procs.2015.03.106.](https://www.researchgate.net/publication/274096294_Removal_of_Duplicate_Rules_for_Association_Rule_Mining_from_Multilevel_Dataset)
+  - [Tran, Anh & Truong, Tin & Le, Bac. (2017). Efficiently mining association rules based on maximum single constraints. Vietnam Journal of Computer Science. 4. 1-17. 10.1007/s40595-017-0096-2. ](https://www.researchgate.net/publication/317378892_Efficiently_mining_association_rules_based_on_maximum_single_constraints)
+  - [Bastide, Yves & Pasquier, Nicolas & Taouil, Rafik & Stumme, Gerd & Lakhal, Lotfi. (2000). Mining Minimal Non-redundant Association Rules Using Frequent Closed Itemsets. Lecture Notes in Computer Science. 10.1007/3-540-44957-4_65. ](https://www.researchgate.net/publication/36410611)
+  - [Tran, Anh & Truong, Tin & Le, Bac. (2014). Simultaneous mining of frequent closed itemsets and their generators: Foundation and algorithm. Engineering Applications of Artificial Intelligence. 36C. 64-80. 10.1016/j.engappai.2014.07.004. ](https://www.researchgate.net/publication/264561134_Simultaneous_mining_of_frequent_closed_itemsets_and_their_generators_Foundation_and_algorithm?ev=publicSearchHeader&_sg=qSNhhkr1co_Kssm8QNsY4XVnSWHsUQsNCZ5SeTXmveWOb53n6BaJKdbIT4lKCSjsALYGSD7Pqa1mLTI)
+  - [Tran, Anh & Truong, Tin & Le, Bac. (2014). Structures of frequent itemsets and classifying structures of association rule set by order relations. International Journal of Intelligent Information and Database Systems. 8. 295-323. 10.1504/IJIIDS.2014.068339. ](https://www.researchgate.net/publication/274565606_Structures_of_frequent_itemsets_and_classifying_structures_of_association_rule_set_by_order_relations)
