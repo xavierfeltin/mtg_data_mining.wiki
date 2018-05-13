@@ -101,10 +101,12 @@ Another example, the generated rule contains more cards on the left and on the r
 ![Example 2](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/magic_card_association_rule_example_2.png)
 
 # Conclusion
-Association rules method looks like a promising approach. APriori and FPGrowth are well documented algorithms so it is not difficult to start generating rules on a small database. When the database is growing, the processing time and the number of rules tend to explode.
- 
-Moreover, how to exploit rules in a recommendation system for helping to build Magic decks is less obvious. The length of rules and their numbers are making this approach difficult to exploit. At the moment, it still remains to find the answer to these problems.
+Association rules method looks like a promising approach. Indeed, it put in relation several cards to find new suggestions. 
 
+Yet, how to exploit these rules in a recommendation system for helping to build Magic decks is less obvious. The length of rules and their numbers are making this approach delicate to exploit.
+
+APriori and FPGrowth are well documented algorithms so it is not difficult to start generating rules on a small database. When the database is growing, the processing time and the number of rules tend to explode.
+ 
 # Webography
 Data-Mining:
   - Machine Learning In Action, Peter Harrington, Manning, 2012
