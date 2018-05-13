@@ -53,6 +53,7 @@ As indicated in the publication, the processing time and memory usage can become
 This problem can be reduced with different approaches:
   - Clustering the data to reduce the amount of data to process for each class
   - Multi-threading to process several items at the same time
+  - Taking advantage of the particular data format for Magic
 
 ## Clustering
 Clustering implies usually to lose interactions between some data since they are seperated in different classes. In results, the recommendations will lose in accuracy.
@@ -67,6 +68,16 @@ If similarity scores between cards were computed without taking into account the
 ## Multi-threading
 Using the clustering "imposed" by Magic's rules make easy exploiting a multi-threading approach.
 A basic approach is to process the data of each class in a separated thread. The results of each class are consolidated together once all the threads are over.
+
+## Data format
+The data used in this approach is finally a boolean value. True if the card is the deck, False otherwise.
+Moreover the list of decks in which a card is present is really sparse since a card is most of the time present in few decks.
+
+Using this particularity, it is possible to encode the list of decks by keeping only the information in which deck the card is present. The decks were the card is absent can be easily deduced if needed.
+
+If the similarity score is based on the cosine angle ( cos(vA,vB) = vA.vB / ||vA||*||vB||) the computation can be simplified as such:
+  - The norm of each vector is simply the square number of decks where the card is present
+  - The scalar product of the two vectors vA and vB is the number of decks in common between cardA and cardB 
 
 # Results
  
