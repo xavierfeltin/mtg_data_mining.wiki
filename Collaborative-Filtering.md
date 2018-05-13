@@ -36,13 +36,13 @@ A lot of platforms let players recommend Magic cards usually with a score from 1
 However, this will not suggest cards that are played together in a deck. Indeed recommendation here are not linked to the notion of cards deck. It is the information that a card is present or not in a deck that is more adapted.
 
 From this, the algorithm from Amazon is adapted as following:
-`for each card1 in catalog
+for each card1 in catalog
   for each deck containing card1
     for each card2 in deck
       register card2 is played with card1
   
   for each card2
-    Compute similarity between card1 and card2`
+    Compute similarity between card1 and card2
 
 The similarity is based on the list of decks in which the card is used. Two cards have a high similarity score if they are used in almost the same decks (a score of 1 means the two cards are used exactly in the same decks).
 
