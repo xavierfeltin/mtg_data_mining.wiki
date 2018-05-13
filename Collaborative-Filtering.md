@@ -31,6 +31,20 @@ The algorithm builds the list of buyers for these two item (1: customer happy, -
 With these two lists, the algorithm processes the similarity score (cosine angle, ...). It obtains 0.8/1.0. Since the score is higher than other items in the catalog, the drill's battery appears in the recommendation list of customer E.  
 
 # In Magic ?
+A lot of platforms let players recommend Magic cards usually with a score from 1 to 5 stars. With this, it is possible to recommend cards the same way as Amazon recommends products. 
+
+However, this will not suggest cards that are played together in a deck. Indeed recommendation here are not linked to the notion of cards deck. It is the information that a card is present or not in a deck that is more adapted.
+
+From this, the algorithm from Amazon is adapted as following:
+`
+for each card1 in catalog
+  for each deck containing card1
+    for each card2 in deck
+      register card2 is played with card1
+  
+  for each card2
+    Compute similarity between card1 and card2
+`
 
 # Results
 
