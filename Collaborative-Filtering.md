@@ -1,4 +1,4 @@
-# [Collaborative filtering](https://en.wikipedia.org/wiki/Collaborative_filtering)
+````# [Collaborative filtering](https://en.wikipedia.org/wiki/Collaborative_filtering)
 Many platforms (e-commerce, video on demands, ...) ask their users to rate their last purchase, the last film they saw ... These ratings are used after to search new items with similar ratings to suggest them to the customer.  
 
 To do these recommendations, collaborative filtering algorithms are used. 
@@ -36,15 +36,13 @@ A lot of platforms let players recommend Magic cards usually with a score from 1
 However, this will not suggest cards that are played together in a deck. Indeed recommendation here are not linked to the notion of cards deck. It is the information that a card is present or not in a deck that is more adapted.
 
 From this, the algorithm from Amazon is adapted as following:
-`
-for each card1 in catalog
+`for each card1 in catalog
   for each deck containing card1
     for each card2 in deck
       register card2 is played with card1
   
   for each card2
-    Compute similarity between card1 and card2
-`
+    Compute similarity between card1 and card2`
 
 # Results
 
