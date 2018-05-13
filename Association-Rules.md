@@ -75,10 +75,7 @@ These two specifities implies:
   - The presence of many frequent itemsets with a big number of items (all low frequent items are grouped around the same support)
   - Rules with a lot of items present on the left and/or the right side
 
-Algorithms generating rules (espcially the ones from Dalat university) generates unique basic rules with a set of items deduced from the frequent itemsets (more exactly their generators) found in the database. From these basic rules, all consequent rules are deduced by swapping side the different items and by making sure there are no duplicates. 
-
-With rules containing sometimes 20 to 40 items, the number of permutations for each rule can be important.
-As such, the number of the rules and their size (number of items) make them difficult to use. Long rules are not meaningful for a final user. Rules need to stay compact to bring meaningful information.
+Algorithms generating rules (espcially the ones from Dalat university) generates unique basic rules with a set of items deduced from the frequent itemsets (more exactly their generators) found in the database. From these basic rules, all consequent rules are deduced by swapping side the different items and by making sure there are no duplicates. With rules containing sometimes 20 to 40 items, the number of permutations for each rule can be important.
 
 ## Turnarounds
 ### Limit the number of frequent itemsets
@@ -95,7 +92,15 @@ To limit the number of rules, as for the frequent itemsets, there is the possibi
 
 Length of rules is harder to implement. Some algorithms from Dalat university like minMax, minMin, maxMin generates rules considering the minimum or the maximum itemsets on the left or on the right side. These algorithms depending of the frequent itemsets may still generate long rules.
 
-A more extreme solution is to force a maximum length on association rules (should be done with A Priori algorithm easier to adapt). For example, no more than three items on the left and no more than two on the right side. This solution requires to think about Magic meta-game. The power of association rules is to make appear interactions between several cards. What a player dream to see is:
+Another solution is to force a maximum length on association rules (should be done with A Priori algorithm easier to adapt). For example, no more than three items on the left and no more than two on the right side. It is necessary to be careful to avoid losing or duplicating rules when splitting them into smaller rules.
 
+How to parameter the number of items on each side of a rule can be troublesome as well. Do I need rules under the format:
+  - 1 card ---> 1 card
+  - 1 card ---> several cards
+  - several cards --> 1 card
+  - several cards --> several cards 
 
 # Conclusion
+Association rules method looks like a promising approach. APriori and FPGrowth are well documented algorithms so it is not difficult to start generating rules on a small database. When the database is growing, the proessing time and the number of rules tend to explode.
+ 
+Moreover, how to exploit rules in a recommendation system for helping to build Magic decks is less obvious. The length of rules and their numbers are making this approach difficult to exploit. At the moment, it still remains to find the answer to these problems.
