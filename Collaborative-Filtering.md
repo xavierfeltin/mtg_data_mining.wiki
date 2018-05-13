@@ -44,6 +44,8 @@ From this, the algorithm from Amazon is adapted as following:
   for each card2
     Compute similarity between card1 and card2`
 
+The similarity is based on the list of decks in which the card is used. Two cards have a high similarity score if they are used in almost the same decks (a score of 1 means the two cards are used exactly in the same decks).
+
 # Results
 
 # Limitations and complexity
