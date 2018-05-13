@@ -1,15 +1,36 @@
 # [Collaborative filtering](https://en.wikipedia.org/wiki/Collaborative_filtering)
-Many platforms (e-commerce, video on demands, ...) ask users to rate their last purchase, the last film they saw ... These ratings are used after to search items with similar ratings to suggest them to the users. It can be used as well to find users with similar tastes and to suggest movies that these "similar users" enjoyed as well.
+Many platforms (e-commerce, video on demands, ...) ask their users to rate their last purchase, the last film they saw ... These ratings are used after to search new items with similar ratings to suggest them to the customer.  
 
-To do this kind of recommendation collaborative filtering algorithms are used.
+To do these recommendations, collaborative filtering algorithms are used. 
+
+For an user, the algorithm aggregates all the movies that the user has seen. Movies have a positive or negative score depending of the recommendation left in the past by the user.
+
+Then the algorithm search other users sharing similar recommendation score for movies in common. Based on this similarity, the algorithm will sugget the movies that the other users liked as well.
 
 # Approach
-The selected approach is the Item to Item collaborative filtering published by [Amazon](https://www.cs.umd.edu/~samir/498/Amazon-Recommendations.pdf).
+The selected approach is the [Item to Item](https://en.wikipedia.org/wiki/Item-item_collaborative_filtering) collaborative filtering published by [Amazon](https://www.cs.umd.edu/~samir/498/Amazon-Recommendations.pdf).
 
+The idea is to process similarity score only between items having common customers. It avoids a lot of unecessary processing since many items do not share common buyers.
 
+The similarity score is based on the list of buyers for each item. A buyer can be rated positively or negatively based on his recommendation.
+ 
+For example:
+Let us consdider a drill and a drill's battery on a e-commerce website.
+Here the following purchased information on these two products:
+  - Customer A bought the drill and the drill's battery. He is satisfied of these two items.
+  - Customer B bought only the drill and he is satisfied.
+  - Customer C bought the two products. He is only satisfied of the drill.
+  - Customer D only bought the battery. He is satisfied of his purchased.
+
+A customer E is consulting the drill on the e-commerce website. The recommendation algorithm will consider to compare the drill with the drill's battery since other customers have bought them together. 
+
+The algorithm builds the list of buyers for these two item (1: customer happy, -1: customer unhappy, 0: customer did not buy the product)
+  - Drill: [1,1,1,0]
+  - Battery: [1,0,-1,1]
+
+With these two lists, the algorithm processes the similarity score (cosine angle, ...). It obtains 0.8/1.0. Since the score is higher than other items in the catalog, the drill's battery appears in the recommendation list of customer E.  
 
 # In Magic ?
-In a Magic context, a deck will be assimilated to a transaction and a card to an item. The objective is to find rules to help to choose the new card depending of the ones already selected.
 
 # Results
 
