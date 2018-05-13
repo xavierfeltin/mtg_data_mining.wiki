@@ -101,6 +101,6 @@ How to parameter the number of items on each side of a rule can be troublesome a
   - several cards --> several cards 
 
 # Conclusion
-Association rules method looks like a promising approach. APriori and FPGrowth are well documented algorithms so it is not difficult to start generating rules on a small database. When the database is growing, the proessing time and the number of rules tend to explode.
+Association rules method looks like a promising approach. APriori and FPGrowth are well documented algorithms so it is not difficult to start generating rules on a small database. When the database is growing, the processing time and the number of rules tend to explode.
  
 Moreover, how to exploit rules in a recommendation system for helping to build Magic decks is less obvious. The length of rules and their numbers are making this approach difficult to exploit. At the moment, it still remains to find the answer to these problems.
