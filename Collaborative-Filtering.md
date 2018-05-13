@@ -48,8 +48,27 @@ for each card1 in catalog
 
 The similarity is based on the list of decks in which the card is used. Two cards have a high similarity score if they are used in almost the same decks (a score of 1 means the two cards are used exactly in the same decks).
 
-# Results
-
 # Limitations and complexity
+As indicated in the publication, the processing time and memory usage can become cricital on big database. 
+This problem can be reduced with different approaches:
+  - Clustering the data to reduce the amount of data to process for each class
+  - Multi-threading to process several items at the same time
+
+##Clustering
+Clustering implies usually to lose interactions between some data since they are seperated in different classes. In results, the recommendations will lose in accuracy.
+
+On the contrary, in Magic, clustering the data will improve the accuracy of the suggestions. This is due to the fact Magic decks are split by the rules in different categories:
+  - Game mode (Legacy, Vintage, Commander, ...)
+  - Mana colors (Blue, White, Blue/White, ...)
+
+When building a deck, a player is choosing a mode and a color. He wishes to see suggestions respecting these constraints.
+If similarity scores between cards were computed without taking into account these categories, the recommendations given to the player will be global and not adapted.
+
+##Multi-threading
+Using the clustering "imposed" by Magic's rules make easy exploiting a multi-threading approach.
+A basic approach is to process the data of each class in a separated thread. The results of each class are consolidated together once all the threads are over.
+
+# Results
+ 
 
 # Conclusion
