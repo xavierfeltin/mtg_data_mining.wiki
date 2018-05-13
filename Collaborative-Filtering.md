@@ -1,4 +1,4 @@
-````# [Collaborative filtering](https://en.wikipedia.org/wiki/Collaborative_filtering)
+# [Collaborative filtering](https://en.wikipedia.org/wiki/Collaborative_filtering)
 Many platforms (e-commerce, video on demands, ...) ask their users to rate their last purchase, the last film they saw ... These ratings are used after to search new items with similar ratings to suggest them to the customer.  
 
 To do these recommendations, collaborative filtering algorithms are used. 
