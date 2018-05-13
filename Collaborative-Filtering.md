@@ -83,3 +83,6 @@ If the similarity score is based on the cosine angle ( cos(vA,vB) = vA.vB / ||vA
  
 
 # Conclusion
+
+# Webography
+  - [Greg Linden, Brent Smith, Jeremy York, 2003,  Amazon.com Recommendations - Item-to-Item Collaborative Filtering](https://www.cs.umd.edu/~samir/498/Amazon-Recommendations.pdf)
