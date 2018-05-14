@@ -80,7 +80,25 @@ If the similarity score is based on the cosine angle ( cos(vA,vB) = vA.vB / ||vA
   - The scalar product of the two vectors vA and vB is the number of decks in common between cardA and cardB 
 
 # Results
- 
+The item-to-item approach generates score of similarity between a pair of cards. Higher the score is, more the cards are played in the same decks.
+
+For example, let us consider the card called "Pia Nalaar". It is a red mana colored card.
+
+Here is two set of three recommendations for this card for Commander mode. The decks used for each set of recommendations are different. The first set is based only on full red colored decks, the second is based on red-black colored decks.
+
+Recommendation for full red mana colored deck:
+![Example 1](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/magic_card_itemtoitem_example1.png)
+
+Recommendation for red-black mana colored deck (bi-color):
+![Example 2](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/magic_card_itemtoitem_example2.png)
+
+Even if the decks are different, some cards are common to both sets ("Abrade" and "Earthshaker Khenra"). Since the number decks used here is small it is difficult to know if they are cards really linked to "Pia Nalaar" or if they are common red cards usually played in Commander for red and red-black colored decks.
+
+What is interesting it is the presence of a black-red card in the second set. It illustrates the fact that cards have different synergies depending of the color and cards authorized. 
+
+If decks of different colors were mixed together, the suggestions will not have correctly taken into account these synergies.
+
+For the readers that consulted before the page about [Association Rules](https://github.com/xavierfeltin/mtg_data_mining/wiki/Association-Rules), the "Aethersphere Harvester" has been suggested for a white/black/red colored decks (once again, the deck database used here is small).
 
 # Conclusion
 
