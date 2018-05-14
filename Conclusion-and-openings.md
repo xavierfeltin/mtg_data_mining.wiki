@@ -9,7 +9,7 @@ Here is a summary of my return of experience with them:
 
 | Association Rules | Item-To-Item |
 |------------- | ------------- |
-| The concept of rule is easy to understand  | Return one score per items pair  |
+| The concept of rule is easy to understand  | Return one score per pair of items |
 | Take into account several cards  | Scalable when data is growing  |
 | A lot of research is done on the field  |  |
 
@@ -17,15 +17,21 @@ Here is a summary of my return of experience with them:
 
 | Association Rules | Item-To-Item |
 |------------- | ------------- |
-| Need to find frequent items beforehand | Consider only items pair |
+| Need to find frequent items beforehand | Consider only pairs of items |
 | Hard to predict how many rules will be generated | Require processing time |
 | Long rules are difficult to interpret for users | |
 | Exploitation of rules in a recommendation system is difficult |  |
 | Require processing time and memory usage |  |
 
+Association rules are interesting by their approach but they are difficult to master and to integrate into an engine.
+
+Even if the item-to-item approach considers only pairs of items, items usually played together will have a good chance to be recommended together. Moreover, similarity scores are easily integrated into a recommendation engine.
 
 ## Latent Semantic Algorithm
+LSA is interesting to provide alternative cards to a particular card. However, it does not bother itself with mode and mana color. It needs external filters (user interface) to suggest cards meaningful to the player.
+
 ## Global results
+
 
 # Openings
 ## How to integrate these approaches
