@@ -14,6 +14,7 @@ Here is a summary of my return of experience with them:
 | A lot of research is done on the field  |  |
 
   - Weak points
+
 | Association Rules | Item-To-Item |
 |------------- | ------------- |
 | Need to find frequent items beforehand | Consider only items pair |
