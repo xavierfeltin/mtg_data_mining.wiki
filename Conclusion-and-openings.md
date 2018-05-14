@@ -10,7 +10,7 @@ Here is a summary of my return of experience with them:
 | Association Rules | Item-To-Item |
 |------------- | ------------- |
 | The concept of rule is easy to understand  | Return one score per items pair  |
-| Take into account several cards  | Scalable when data are growing  |
+| Take into account several cards  | Scalable when data is growing  |
 | A lot of research is done on the field  |  |
 
   - Weak points
