@@ -6,7 +6,7 @@ Example: A + B ---> C, if the user has choosen A and B, he will probably choose 
 
 # Approach
 ## Step 1: find frequent items
-The different approaches are working with frequent items. Frequent items are simply items (or set of items) appearing often enough to be considered to determine new rules. This frequency thresold is determined by developers. A smaller frequency will induce more rules since the algorithm will consider more frequent items.
+The different approaches are working with frequent items. Frequent items are simply items (or set of items) appearing often enough to be considered to determine new rules. This frequency threshold is determined by developers. A smaller frequency will induce more rules since the algorithm will consider more frequent items.
 
 The main differences between approaches are concerning usually:
   - The memory required
