@@ -7,6 +7,6 @@
     - Based on [cards selection](https://github.com/xavierfeltin/mtg_data_mining/wiki/Card-selection): 
       - [Association Rules](https://github.com/xavierfeltin/mtg_data_mining/wiki/Association-Rules)
       - [Collaborative Filtering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Collaborative-Filtering)
-  - Status and results
+  - [Conclusion and openings](https://github.com/xavierfeltin/mtg_data_mining/wiki/Conclusion-and-openings)
 
 Thanks to [MTGDecks](http://mtgdecks.net) to provide decks data that I can use for testing purposes.
