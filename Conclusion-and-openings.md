@@ -41,3 +41,4 @@ The results obtained from a sample of around 500 decks for each mode are encoura
   - Association rules: this area is huge and the present results are not really satisfying. (master the number and length of rules, exploit the rules in an recommendaiton system)
   - Collaborative filtering: there is still need to perform some tests on a bigger decks database to criticize the suggestions performed by this approach.
   - Magic websites: integrate these approaches into an actual Magic decks's building website
+  - ...
