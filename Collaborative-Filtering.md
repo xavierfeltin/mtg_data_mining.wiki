@@ -101,6 +101,9 @@ If decks of different colors were mixed together, the suggestions will not have 
 For the readers that consulted before the page about [Association Rules](https://github.com/xavierfeltin/mtg_data_mining/wiki/Association-Rules), the "Aethersphere Harvester" has been suggested for a white/black/red colored decks (once again, the deck database used here is small).
 
 # Conclusion
+Despite being a bit complex at first sight, Item-to_item approach is easy to exploit. It computes similarity scores based on the usage of cards in decks. With a score value, it is easy and fast to make suggestions to players.
+
+Yet, the method requires a lot of processing for numerous data. So multi-threading and computing optimizations are important for production databases.
 
 # Webography
   - [Greg Linden, Brent Smith, Jeremy York, 2003,  Amazon.com Recommendations - Item-to-Item Collaborative Filtering](https://www.cs.umd.edu/~samir/498/Amazon-Recommendations.pdf)
