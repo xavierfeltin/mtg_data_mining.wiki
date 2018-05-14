@@ -32,8 +32,12 @@ Even if the item-to-item approach considers only pairs of items, items usually p
 LSA is interesting to provide alternative cards to a particular card. However, it does not bother itself with mode and mana color. It needs external filters (user interface) to suggest cards meaningful to the player.
 
 ## Global results
-
+The results obtained from a sample of around 500 decks for each mode are encouraging:
+  - LSA suggestions are consistent. Probably more tuning on the descriptors generation could bring a better quality on the results.
+  - Even if this sample is a bit light when it is split between colors, the Item-To-Item suggestions are promising and consistent with some Association rules results.
 
 # Openings
-## How to integrate these approaches
-## Other possible studies
+  - Latent Semantic Analysis: this project only scratched the Latent Semantic Analysis field. Bag of Words was chosen for its simplicity to comprehend. Others models exist and may give better results.
+  - Association rules: this area is huge and the present results are not really satisfying. (master the number and length of rules, exploit the rules in an recommendaiton system)
+  - Collaborative filtering: there is still need to perform some tests on a bigger decks database to criticize the suggestions performed by this approach.
+  - Magic websites: integrate these approaches into an actual Magic decks's building website
