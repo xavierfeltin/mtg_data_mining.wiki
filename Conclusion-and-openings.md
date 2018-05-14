@@ -36,6 +36,12 @@ The results obtained from a sample of around 500 decks for each mode are encoura
   - LSA suggestions are consistent. Probably more tuning on the descriptors generation could bring a better quality on the results.
   - Even if this sample is a bit light when it is split between colors, the Item-To-Item suggestions are promising and consistent with some Association rules results.
 
+Item-to-Item can produce several suggestions with the same score. Usually, the player sees only the N first best suggestions. In case of equality, an approach is to add a second score for breaking this equality. 
+
+The power of a deck is linked to the interactions between the cards constituing it. The cards may be adding/removing effects on other cards by using their names, type, subtype, special rules (...) into their descriptions. Thus, these interactions are words common to different cards. 
+
+For these reasons, content similarity obtained from the LSA approach is an interesting metric to decide between two equal suggestions from the Item-To-Item algorithm. A stronger content similarity score may indicate a stronger interaction between the selected card and the suggested card. 
+
 # Openings
   - Latent Semantic Analysis: this project only scratched the Latent Semantic Analysis field. Bag of Words was chosen for its simplicity to comprehend. Others models exist and may give better results.
   - Association rules: this area is huge and the present results are not really satisfying. (master the number and length of rules, exploit the rules in an recommendaiton system)
