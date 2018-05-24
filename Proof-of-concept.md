@@ -68,13 +68,16 @@ The decks are divided as follow:
 
 As said before, the strategies and the choices made by the players really depend of the mode and the colors played. The table clearly show different repartitions in colors depending of the mode. Some cards combinations may be strong in some mode and really weak in some others.
 
-Note: since, this project is working with 5000 decks by category, there are some categories that have really few decks (the limit of the deck sampe is set to 30 decks. The number are in bold inside the above table). The item scores processed from the collaborative filtering for these categories are not really representative. Thus, be careful when consulting the data.
+Note: since, this project is working with 5000 decks by category, there are some categories that have really few decks . The lower limit for _reliable_ results from the deck samples is set to 30 decks. Categories with less than 30 decks are displayed in bold inside the above table. The item scores processed from the collaborative filtering for these categories are not really representative. Thus, be careful when consulting the results.
 
-## Conclusion
-This POC shows the possibilities from these approaches. Actual websites have hundred of thousands of decks to process to generate meaningful recommendations for their players.
+## Technical considerations
+All the data processing for this project has been done on my laptop. I did not use external ressources. The data were processed in 30 - 40mn by using 4 cores in parallel. However, the generation of results included some data sorting since the web application is not using a database for data storage (only a JSON file).
 
 The use of a database will be helpful to develop more efficient sorting and filtering functionalities. For example, the website will not suggesst text recommendations for cards not matching the deck colors chosen by the player.
 
-Magic the Gathering is regularly evolving by including new cards. Old game styles may become forsaken by the players. To integrate too old decks of cards in the recommendation process may lead to insatisfactory results for the players.
+## Conclusion
+This POC shows the possibilities of data science approaches applied to a complex game such as Magic. 
 
-All the data processing for this project has been done on my laptop. I did not use external ressources. The data were processed in 30 - 40mn by using 4 cores in parallel. However, the generation of results included some data sorting since the web application is not using a database for data storage (only a JSON file).
+Actual websites with hundred of thousands of decks at their disposal will be able to generate more meaningful recommendations for their players.
+
+However, they need to remain careful. Magic the Gathering is regularly evolving by including new cards. Old game styles may become forsaken by the players. The integration of too old decks of cards in the recommendation process may lead to insatisfactory results for the players.
