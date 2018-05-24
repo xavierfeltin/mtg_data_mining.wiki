@@ -32,34 +32,34 @@ The decks are divided as follow:
 
 | Colors  | Commander | Legacy | Pauper | Standard | Vintage |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Black | 117 | 99 | 99  | 58| Content Cell  |
-| Blue | 494 | 9 | 127 | **14** | Content Cell  |
-| Green | 407 | 0 | 35 | 47 | Content Cell  |
-| Red | 269 | 42 | 237 | 388 | Content Cell  |
-| White | 47 | 41 | **4** | 41 | Content Cell  |
-| No Color | **1** | **11** | 0 | 0 | Content Cell  |
-| Black Blue | **22**| 60 | 521 | 282 | Content Cell  |
-| Black Green | 103 | 32 | 43 | 160 | Content Cell  |
-| Black Red | **17**| 193 | **22** | 337 | Content Cell  |
-| Black White | 53 | 160 | 89  | 172 | Content Cell  |
-| Blue Green | **7** | 0 | 103 | 80 | Content Cell  |
-| Blue Red | 104 | 18 | 629 | 80 | Content Cell  |
-| Blue White | 145 | 32 | 129 | 393 | Content Cell  |
-| Green Red | **13** | **7** | 188 | 144 | Content Cell  |
-| Green White | 49 | **21** | 57  | 129 | Content Cell  |
-| Red White | **23**| 19  | 104 | 52 | Content Cell  |
-| Black Blue Green | 301 | 350 | **29** | 215 | Content Cell  |
-| Black Blue Red | 338 | 332 | 162 | 417 | Content Cell  |
-| Black Blue White | **16**| 184 | **22** | 185 | Content Cell  |
-| Black Green Red | 82 | 110 | 378 | 52 | Content Cell  |
-| Black Green White | 58 | 315 | **19** | 37 | Content Cell  |
-| Black Red White | 340 | 160 | 75 | 188 | Content Cell  |
-| Blue Green Red | 168 | **13** | 264 | **21** | Content Cell  |
-| Blue Green White | 37 | **16**  | **26** | 85 | Content Cell  |
-| Blue Red White | 147 | 45  | 182  | **20** | Content Cell  |
-| Green Red White | 53  | **5** | 182 | 43 | Content Cell  |
-| Black Blue Green Red | 66 | 1326 | 162 | 35 | Content Cell  |
-| Black Blue Green White | 202 | 377 | **4** | **23** | Content Cell  |
-| Black Green Red White | 129 | 266 | **22**  | **6** | Content Cell  |
-| Blue Green Red white | 57 | **4** | 669 | **23** | Content Cell  |
-| Black Blue Green Red White | 31 | 339  | 410 | 33 | Content Cell  |
+| Black | 117 | 99 | 99  | 58| **1** |
+| Blue | 494 | **9** | 127 | **14** | **3** |
+| Green | 407 | 0 | 35 | 47 | 0 |
+| Red | 269 | 42 | 237 | 388 | **2** |
+| White | 47 | 41 | **4** | 41 | 0 |
+| No Color | **1** | **11** | 0 | 0 | 0 |
+| Black Blue | **22**| 60 | 521 | 282 | **22** |
+| Black Green | 103 | 32 | 43 | 160 | 0 |
+| Black Red | **17**| 193 | **22** | 337 | **7** |
+| Black White | 53 | 160 | 89  | 172 | 0 |
+| Blue Green | **7** | 0 | 103 | 80 | 0 |
+| Blue Red | 104 | 18 | 629 | 80 | 36 |
+| Blue White | 145 | 32 | 129 | 393 | 135 |
+| Green Red | **13** | **7** | 188 | 144 | 0 |
+| Green White | 49 | **21** | 57  | 129 | **3** |
+| Red White | **23**| 19  | 104 | 52 | **5** |
+| Black Blue Green | 301 | 350 | **29** | 215 | 115 |
+| Black Blue Red | 338 | 332 | 162 | 417 | 96 |
+| Black Blue White | **16**| 184 | **22** | 185 | **24** |
+| Black Green Red | 82 | 110 | 378 | 52 | **1** |
+| Black Green White | 58 | 315 | **19** | 37 | **11** |
+| Black Red White | 340 | 160 | 75 | 188 | **4**  |
+| Blue Green Red | 168 | **13** | 264 | **21** | 47 |
+| Blue Green White | 37 | **16**  | **26** | 85 | 47 |
+| Blue Red White | 147 | 45  | 182  | **20** | 162 |
+| Green Red White | 53  | **5** | 182 | 43 | **4** |
+| Black Blue Green Red | 66 | 1326 | 162 | 35 | 130 |
+| Black Blue Green White | 202 | 377 | **4** | **23** | 35 |
+| Black Green Red White | 129 | 266 | **22**  | **6** | **9** |
+| Blue Green Red white | 57 | **4** | 669 | **23** | 49 |
+| Black Blue Green Red White | 31 | 339  | 410 | 33 | 2816 |
