@@ -46,10 +46,10 @@ Despite being attractive, approaches based on association rules have many pitfal
 ## Card repartition among several decks
 The repartition of cards in Magic the Gathering does not synergize really well with Association Rules. Association Rules are based on frequent items. To be frequent an item (or a set of items) need to be present a certain number of times across the records of the database (its support). 
 
-In the Magic world, most of the cards are seldom present across several deck. Here a graph of cards repartition across the deck database (around 2 500 decks matching 2 400 cards given by [MTGDecks](https://mtgdecks.net/)).
+In the Magic world, most of the cards are seldom present across several deck. Here a graph of cards repartition across  a small deck database (around 2 500 decks matching 2 400 cards given by [MTGDecks](https://mtgdecks.net/)).
 ![Card repartition](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/card_repartition_in_decks.png)
 
-In this database, 1400 cards are present only in 10% of the available decks. Only a few cards (around 30, maybe less) are present in more than 30% of the decks. This particularity is due to the depth of Magic with more than 19 000 published cards.
+In this database, 1400 cards are present only in less than 10% of the decks. Only a few cards (around 30, maybe less) are present in more than 30% of the decks. This particularity is due to the depth of Magic with more than 20 000 published cards.
 
 A few cards are often selected for a particular decks colors. They are like the frame of a house. But the remaining cards, the interesting ones, can be very different from a deck to another depending of extensions used, current meta-game, player preference, cards available, ...
 
