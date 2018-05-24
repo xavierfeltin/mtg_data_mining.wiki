@@ -1,6 +1,8 @@
 # Proof of concept (POC)
 This POC aims to demonstrate the interest of this research around Latent Semantic Analysis and Collaborative Filtering applied to the card game Magic the Gathering.
 
+The POC is available here: [https://xavierfeltin.github.io/mtg_data_mining/](https://xavierfeltin.github.io/mtg_data_mining/)
+
 ## Structure of the application
 The application is divided into parts the index page and the recommendation page.
 
