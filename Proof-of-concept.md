@@ -38,7 +38,7 @@ The decks are divided as follow:
 | Red | 269 | 42 | 237 | Content Cell  | Content Cell  |
 | White | 47 | 41 | **4** | Content Cell  | Content Cell  |
 | No Color | **1** | **11** | 0 | Content Cell  | Content Cell  |
-| Black Blue | **22 **| 60 | 521 | Content Cell  | Content Cell  |
+| Black Blue | **22**| 60 | 521 | Content Cell  | Content Cell  |
 | Black Green | 103 | 32 | 43 | Content Cell  | Content Cell  |
 | Black Red | **17 **| 193 | **22** | Content Cell  | Content Cell  |
 | Black White | 53 | 160 | 89  | Content Cell  | Content Cell  |
@@ -47,10 +47,10 @@ The decks are divided as follow:
 | Blue White | 145 | 32 | 129 | Content Cell  | Content Cell  |
 | Green Red | **13** | **7** | 188 | Content Cell  | Content Cell  |
 | Green White | 49 | **21** | 57  | Content Cell  | Content Cell  |
-| Red White | **23 **| 19  | 104 | Content Cell  | Content Cell  |
+| Red White | **23**| 19  | 104 | Content Cell  | Content Cell  |
 | Black Blue Green | 301 | 350 | **29** | Content Cell  | Content Cell  |
 | Black Blue Red | 338 | 332 | 162 | Content Cell  | Content Cell  |
-| Black Blue White | **16 **| 184 | **22** | Content Cell  | Content Cell  |
+| Black Blue White | **16**| 184 | **22** | Content Cell  | Content Cell  |
 | Black Green Red | 82 | 110 | 378 | Content Cell  | Content Cell  |
 | Black Green White | 58 | 315 | **19** | Content Cell  | Content Cell  |
 | Black Red White | 340 | 160 | 75 | Content Cell  | Content Cell  |
