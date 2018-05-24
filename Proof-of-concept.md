@@ -63,3 +63,7 @@ The decks are divided as follow:
 | Black Green Red White | 129 | 266 | **22**  | **6** | **9** |
 | Blue Green Red white | 57 | **4** | 669 | **23** | 49 |
 | Black Blue Green Red White | 31 | 339  | 410 | 33 | 2816 |
+
+As said before, the strategies and the choices made by the players really depend of the mode and the colors played. The table clearly show different repartitions in colors depending of the mode. Some cards combinations may be strong in some mode and really weak in some others.
+
+Note: since, this project is working with only 5000 decks by category, there are some categories that have really few decks (the limit of the deck sampe is set to 30 decks. The number are in bold inside the above table). The item scores processed from the collaborative filtering for these categories are not really representative. Thus, be careful when consulting the data.
