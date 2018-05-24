@@ -32,34 +32,34 @@ The decks are divided as follow:
 
 | Colors  | Commander | Legacy | Pauper | Standard | Vintage |
 | ------------- | ------------- | ------------- | ------------- | ------------- | ------------- |
-| Black | 117 | Content Cell  | Content Cell  | 99 | Content Cell  |
-| Blue | 494 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Green | 407 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Red | 269 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| White | 47 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| No Color | **1** | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Black Blue | 22 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Black Green | 103 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Black Red | 17 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Black White | 53 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Blue Green | **7** | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Blue Red | 104 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Blue White | 145 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Green Red | 13 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Green White | 49 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Red White | 23 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Black Blue Green | 301 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Black Blue Red | 338 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Black Blue White | 16 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Black Green Red | 82 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Black Green White | 58 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Black Red White | 340 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Blue Green Red | 168 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Blue Green White | 37 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Blue Red White | 147 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Green Red White | 53  | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Black Blue Green Red | 66 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Black Blue Green White | 202 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Black Green Red White | 129 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Blue Green Red white | 57 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
-| Black Blue Green Red White | 31 | Content Cell  | Content Cell  | Content Cell  | Content Cell  |
+| Black | 117 | 99 | Content Cell  | 99 | Content Cell  |
+| Blue | 494 | 9 | Content Cell  | Content Cell  | Content Cell  |
+| Green | 407 | 0 | Content Cell  | Content Cell  | Content Cell  |
+| Red | 269 | 42 | Content Cell  | Content Cell  | Content Cell  |
+| White | 47 | 41 | Content Cell  | Content Cell  | Content Cell  |
+| No Color | **1** | **11** | Content Cell  | Content Cell  | Content Cell  |
+| Black Blue | 22 | 60 | Content Cell  | Content Cell  | Content Cell  |
+| Black Green | 103 | 32 | Content Cell  | Content Cell  | Content Cell  |
+| Black Red | 17 | 193 | Content Cell  | Content Cell  | Content Cell  |
+| Black White | 53 | 160 | Content Cell  | Content Cell  | Content Cell  |
+| Blue Green | **7** | 0 | Content Cell  | Content Cell  | Content Cell  |
+| Blue Red | 104 | 18 | Content Cell  | Content Cell  | Content Cell  |
+| Blue White | 145 | 32 | Content Cell  | Content Cell  | Content Cell  |
+| Green Red | 13 | **7** | Content Cell  | Content Cell  | Content Cell  |
+| Green White | 49 | **21** | Content Cell  | Content Cell  | Content Cell  |
+| Red White | 23 | 19  | Content Cell  | Content Cell  | Content Cell  |
+| Black Blue Green | 301 | 350 | Content Cell  | Content Cell  | Content Cell  |
+| Black Blue Red | 338 | 332 | Content Cell  | Content Cell  | Content Cell  |
+| Black Blue White | 16 | 184 | Content Cell  | Content Cell  | Content Cell  |
+| Black Green Red | 82 | 110 | Content Cell  | Content Cell  | Content Cell  |
+| Black Green White | 58 | 315 | Content Cell  | Content Cell  | Content Cell  |
+| Black Red White | 340 | 160 | Content Cell  | Content Cell  | Content Cell  |
+| Blue Green Red | 168 | **13** | Content Cell  | Content Cell  | Content Cell  |
+| Blue Green White | 37 | **16**  | Content Cell  | Content Cell  | Content Cell  |
+| Blue Red White | 147 | 45  | Content Cell  | Content Cell  | Content Cell  |
+| Green Red White | 53  | **5** | Content Cell  | Content Cell  | Content Cell  |
+| Black Blue Green Red | 66 | 1326 | Content Cell  | Content Cell  | Content Cell  |
+| Black Blue Green White | 202 | 377 | Content Cell  | Content Cell  | Content Cell  |
+| Black Green Red White | 129 | 266 | Content Cell  | Content Cell  | Content Cell  |
+| Blue Green Red white | 57 | **4** | Content Cell  | Content Cell  | Content Cell  |
+| Black Blue Green Red White | 31 | 339  | Content Cell  | Content Cell  | Content Cell  |
