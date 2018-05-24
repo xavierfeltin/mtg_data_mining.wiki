@@ -18,3 +18,10 @@ The text recommendations are computed from all the cards available in the test s
 
 The item recommendations are computed by mode (commander, legacy, ...) and by color of decks since the choices and the strategies made by the players differs greatly depending of these two factors.
 ![Item recommendations](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/web_visu_index_item_recommendation_page.png)
+
+## Which data?
+The data used to compute the recommendations are coming from:
+  - MTGJson ([link](https://mtgjson.com/)): Json containing the description and the different data (mana cost, multiverseid, ...) about all the cards in Magic.
+  - MTGDeck ([link](https://mtgdecks.net/)): in partnership with the webmaster sharing for this project 5000 dekcs of each mode (commander, legacy, modern, standard, pauper and vintage).
+
+The cards images used in the web interface are coming from http://gatherer.wizards.com. After asking Wizards and reading the fan-content policy, it seems ok to use them in this context (free, non-commercial, fan-content, ...) ([link](http://company.wizards.com/fancontentpolicy)).
