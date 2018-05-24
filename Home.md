@@ -9,9 +9,3 @@
       - [Collaborative Filtering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Collaborative-Filtering)
   - [Proof of concept](https://github.com/xavierfeltin/mtg_data_mining/wiki/Proof-of-concept)
   - [Conclusion and openings](https://github.com/xavierfeltin/mtg_data_mining/wiki/Conclusion-and-openings)
-
-Thanks to [MTGDecks](http://mtgdecks.net) to provide sample of decks data for this project.
-
-Special thanks to: 
-  - [Guilhem Brouat](https://www.linkedin.com/in/guilhem-brouat-b09148a5/) for his mentoring on Angular
-  - [Raphael Deau](https://www.linkedin.com/in/rapha%C3%ABl-deau-015a7712a/) for his feedbacks on Python
