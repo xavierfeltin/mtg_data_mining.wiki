@@ -88,13 +88,10 @@ Here is a summary:
   - The two cards are sharing most of their decks
 <table>
   <tr>
-    <td></td>
-    <td></td>
-    <td colspan="2">Card 2</td>
+    <td colspan="2" rowspan="2"></td>
+    <td colspan="2"><center>Card 2</center></td>
   </tr>
   <tr>
-    <td></td>
-    <td></td>
     <td>Little played</td>
     <td>Played a lot</td>
   </tr>
