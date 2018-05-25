@@ -134,7 +134,7 @@ Here is a summary:
 
 
 ## Example
-For example, let us consider the card called "Pia Nalaar". It is a red mana colored card.
+For example, let us consider the card called "Pia Nalaar". It is a red mana colored card often played.
 
 Here is two set of three recommendations for this card for Commander mode. The decks used for each set of recommendations are different. The first set is based only on full red colored decks, the second is based on red-black colored decks.
 
@@ -144,11 +144,14 @@ Recommendation for full red mana colored deck:
 Recommendation for red-black mana colored deck (bi-color):
 ![Example 2](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/magic_card_itemtoitem_example2.png)
 
-Even if the decks are different, some cards are common to both sets ("Abrade" and "Earthshaker Khenra"). Since the number decks used here is small it is difficult to know if they are cards really linked to "Pia Nalaar" or if they are common red cards usually played in Commander for red and red-black colored decks.
+Let us consider that "Pia Nalaar" is a card played a lot. The item scores are average to very high. This means, the cards recommended with "Pia Nalaar" are played often as well and they are usually played with this card.
 
+Even if the decks are different, some cards are common to both sets ("Abrade" and "Earthshaker Khenra"). 
 What is interesting it is the presence of a black-red card in the second set. It illustrates the fact that cards have different synergies depending of the color and cards authorized. 
 
 If decks of different colors were mixed together, the suggestions will not have correctly taken into account these synergies.
+
+However, since the sample of decks is small (500 deck), it is difficult to know if they are cards really linked to "Pia Nalaar" or if they are common red cards usually played in Commander for red and red-black colored decks and the decks are representing too much the "Pia Nalaar" card.
 
 For the readers that consulted before the page about [Association Rules](https://github.com/xavierfeltin/mtg_data_mining/wiki/Association-Rules), the "Aethersphere Harvester" has been suggested for a white/black/red colored decks (once again, the deck database used here is small).
 
@@ -156,6 +159,8 @@ For the readers that consulted before the page about [Association Rules](https:/
 Despite being a bit complex at first sight, Item-to_item approach is easy to exploit. It computes similarity scores based on the usage of cards in decks. With a score value, it is easy and fast to make suggestions to players.
 
 Yet, the method requires a lot of processing for numerous data. So multi-threading and computing optimizations are important for production databases.
+
+The approach described here favors cards with similar support across the decks. So synergies between a new card and a old card often played will not be very promoted by this approach at the beginning. This new combination will appear a bit later when more decks will become available.
 
 # Webography
   - [Greg Linden, Brent Smith, Jeremy York, 2003,  Amazon.com Recommendations - Item-to-Item Collaborative Filtering](https://www.cs.umd.edu/~samir/498/Amazon-Recommendations.pdf)
