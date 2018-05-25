@@ -102,11 +102,11 @@ Here is a summary:
     <td rowspan="2">Card 1</td>
     <td>Little Played</td>
     <td>Very high score</td>
-    <td>Low to high score</td>
+    <td>Low score if ||card2|| >> ||card1|| <br/> Medium/High score if ||card2|| > ||card1|| </td>
   </tr>
   <tr>
     <td>Played a lot</td>
-    <td>Low to high score</td>
+    <td>Low score if ||card2|| >> ||card1|| <br/> Medium/High score if ||card2|| > ||card1|| </td>
     <td>Very high score</td>
   </tr>
 </table>
