@@ -89,20 +89,20 @@ Here is a summary:
 <table>
   <tr>
     <td colspan="2" rowspan="2"></td>
-    <td colspan="2"><center>Card 2</center></td>
+    <td colspan="2"><b>Card 2</b></td>
   </tr>
   <tr>
-    <td>Little played</td>
-    <td>Played a lot</td>
+    <td><b>Little played</b></td>
+    <td><b>Played a lot</b></td>
   </tr>
   <tr>
-    <td rowspan="2">Card 1</td>
-    <td>Little Played</td>
+    <td rowspan="2"><b>Card 1</b></td>
+    <td><b>Little Played</b></td>
     <td>Very high score</td>
     <td>Low score if ||card2|| >> ||card1||<br/>Avg/High if ||card2|| > ||card1||</td>
   </tr>
   <tr>
-    <td>Played a lot</td>
+    <td><b>Played a lot</b></td>
     <td>Low score if ||card2|| >> ||card1||<br/>Avg/High if ||card2|| > ||card1||</td>
     <td>Very high score</td>
   </tr>
