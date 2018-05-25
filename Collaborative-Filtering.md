@@ -104,7 +104,7 @@ Here is a summary:
   <tr>
     <td><b>Played a lot</b></td>
     <td>Low score if ||card2|| >> ||card1||<br/>Avg/High if ||card2|| > ||card1||</td>
-    <td>Very high score</td>
+    <td>High to very high score</td>
   </tr>
 </table>
 
