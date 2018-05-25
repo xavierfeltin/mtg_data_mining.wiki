@@ -72,6 +72,14 @@ As said before, the strategies and the choices made by the players really depend
 
 Note: since, this project is working with 5000 decks by category, there are some categories that have really few decks . The lower limit for _reliable_ results from the deck samples is set to 30 decks. Categories with less than 30 decks are displayed in bold inside the above table. The item scores processed from the collaborative filtering for these categories are not really representative. Thus, be careful when consulting the results.
 
+## Cards repartition
+Here is the repartition of the 5505 cards across the decks from every mode (around 25 000 decks):
+![Cards repartition](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/web_visu_cards_support.png)
+
+Most of the cards are present in less than 10% of the decks. Thus, 85-90% of the cards can be considered to be played a little compared to the number of decks. the 10-15% cards remaining are common cards used to structure a deck.
+
+With this repartition, the collaborative filtering approach is meaningful since most of the cards have the almost the same support across the database (see the [collaborative filtering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Collaborative-Filtering) page for more information).
+
 ## Technical considerations
 All the data processing for this project has been done on my laptop. I did not use external ressources. The data were processed in 30 - 40mn by using 4 cores in parallel. However, the generation of results included some data sorting since the web application is not using a database for data storage (only a JSON file).
 
