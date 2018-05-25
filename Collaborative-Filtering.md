@@ -89,11 +89,11 @@ Here is a summary:
 <table>
   <tr>
     <td colspan="2" rowspan="2"></td>
-    <td colspan="2"><b>Card 2</b></td>
+    <td colspan="2" align="middle"><b>Card 2</b></td>
   </tr>
   <tr>
-    <td><b>Little played</b></td>
-    <td><b>Played a lot</b></td>
+    <td align="middle"><b>Little played</b></td>
+    <td align="middle"><b>Played a lot</b></td>
   </tr>
   <tr>
     <td rowspan="2"><b>Card 1</b></td>
