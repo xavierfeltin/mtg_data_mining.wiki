@@ -1,5 +1,5 @@
 # Proof of concept (POC)
-This POC aims to demonstrate the interest of this research around Latent Semantic Analysis and Collaborative Filtering applied to the card game Magic the Gathering.
+This POC aims to demonstrate the interest of this research around [Latent Semantic Analysis](https://github.com/xavierfeltin/mtg_data_mining/wiki/Latent-Semantic-Analysis) and [Collaborative Filtering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Collaborative-Filtering) applied to the card game [Magic the Gathering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Magic-the-gathering).
 
 The POC is available here: [https://xavierfeltin.github.io/mtg_data_mining/](https://xavierfeltin.github.io/mtg_data_mining/)
 
@@ -11,9 +11,9 @@ The application is divided into parts the index page and the recommendation page
 ![Index page](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/web_visu_index_page.png)
 
 ### Recommendation page
-The recommendation page containing the recommendations for a card selected from the welcome page (or on the recommendation page). This page displays two kind of recommendations:
-  - By text by analysing the content of the cards through the Latent Semantic Analysis approach
-  - By item selected in the decks obtained through the Collaborative Filtering approach (and completed with the LSA approach)
+The recommendation page containing the [recommendations]([recommendation](https://github.com/xavierfeltin/mtg_data_mining/wiki/Project)) for a card selected from the welcome page (or on the recommendation page). This page displays two kind of recommendations:
+  - By text by analysing the content of the cards through the [Latent Semantic Analysis](https://github.com/xavierfeltin/mtg_data_mining/wiki/Latent-Semantic-Analysis) approach
+  - By item selected in the decks obtained through the [Collaborative Filtering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Collaborative-Filtering) approach (and completed with the LSA approach)
 
 The text recommendations are computed from all the cards available in the test set (around 5500 cards).
 ![Text recommendations](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/web_visu_index_text_recommendation_page.png)
@@ -21,13 +21,15 @@ The text recommendations are computed from all the cards available in the test s
 The item recommendations are computed by mode (commander, legacy, ...) and by color of decks since the choices and the strategies made by the players differs greatly depending of these two factors.
 ![Item recommendations](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/web_visu_index_item_recommendation_page.png)
 
+Even if [Association Rules](https://github.com/xavierfeltin/mtg_data_mining/wiki/Association-Rules) have been a subject of study, they are not exploited at the moment in this POC.
+
 ## Data
 ### Which data?
 The data used to compute the recommendations are coming from:
-  - MTGJson ([link](https://mtgjson.com/)): Json containing the description and the different data (mana cost, multiverseid, ...) about all the cards in Magic.
-  - MTGDeck ([link](https://mtgdecks.net/)): in partnership with the webmaster sharing for this project 5000 dekcs of each mode (commander, legacy, standard, pauper and vintage).
+  - [MTGJson](https://mtgjson.com/): Json containing the description and the different data (mana cost, multiverseid, ...) about all the cards in Magic.
+  - [MTGDeck](https://mtgdecks.net/): in partnership with the webmaster sharing for this project 5000 dekcs of each mode (commander, legacy, standard, pauper and vintage).
 
-The cards images used in the web interface are coming from "gatherer.wizards.com". After asking Wizards and reading the fan-content policy, it seems ok to use them in this context (free, non-commercial, fan-content, ...) ([link](http://company.wizards.com/fancontentpolicy)).
+The cards images used in the web interface are coming from "[gatherer.wizards.com](http//gatherer.wizards.com)". After asking Wizards and reading the [fan content policy](http://company.wizards.com/fancontentpolicy), it seems ok to use them in this context (free, non-commercial, fan-content, ...).
 
 ### Decks repartitions
 The decks are divided as follow:
