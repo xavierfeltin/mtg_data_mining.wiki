@@ -82,4 +82,4 @@ This POC shows the possibilities of data science approaches applied to a complex
 
 Actual websites with hundred of thousands of decks at their disposal will be able to generate more meaningful recommendations for their players.
 
-However, they need to remain careful. Magic the Gathering is regularly evolving by including new cards. Old game styles may become forsaken by the players. The integration of too old decks of cards in the recommendation process may lead to insatisfactory results for the players.
+However, they need to remain careful. Magic the Gathering is regularly evolving by including new cards. Old game styles may become forsaken by the players. The integration of too old decks of cards in the recommendation process may lead to disappointing results for the players.
