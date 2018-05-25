@@ -109,7 +109,27 @@ Here is a summary:
 </table>
 
   - The two cards are sharing few or none of their decks
-
+<table>
+  <tr>
+    <td colspan="2" rowspan="2"></td>
+    <td colspan="2" align="middle"><b>Card 2</b></td>
+  </tr>
+  <tr>
+    <td align="middle"><b>Little played</b></td>
+    <td align="middle"><b>Played a lot</b></td>
+  </tr>
+  <tr>
+    <td rowspan="2"><b>Card 1</b></td>
+    <td><b>Little Played</b></td>
+    <td>Low to very low score</td>
+    <td>Very low score</td>
+  </tr>
+  <tr>
+    <td><b>Played a lot</b></td>
+    <td>Very low score</td>
+    <td>Low to very low score</td>
+  </tr>
+</table>
 
 
 
