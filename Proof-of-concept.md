@@ -76,9 +76,9 @@ Note: since, this project is working with 5000 decks by category, there are some
 Here is the repartition of the 5505 cards across the decks from every mode (around 25 000 decks):
 ![Cards repartition](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/web_visu_cards_support.png)
 
-Most of the cards are present in less than 10% of the decks. Thus, 85-90% of the cards can be considered to be played a little compared to the number of decks. the 10-15% cards remaining are common cards used to structure a deck.
+Most of the cards are present in less than 10% of the decks. Thus, 85-90% of the cards can be considered to be played a little compared to the number of decks. The 10-15% cards remaining are common cards used to structure a deck.
 
-With this repartition, the collaborative filtering approach is meaningful since most of the cards have the almost the same support across the database (see the [collaborative filtering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Collaborative-Filtering) page for more information).
+With this repartition, the collaborative filtering approach is meaningful since most of the cards have almost the same support across the database (see the [collaborative filtering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Collaborative-Filtering) page for more information).
 
 ## Technical considerations
 All the data processing for this project has been done on my laptop. I did not use external ressources. The data were processed in 30 - 40mn by using 4 cores in parallel. However, the generation of results included some data sorting since the web application is not using a database for data storage (only a JSON file).
