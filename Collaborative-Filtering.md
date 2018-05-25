@@ -80,8 +80,42 @@ If the similarity score is based on the cosine angle ( cos(vA,vB) = vA.vB / ||vA
   - The scalar product of the two vectors vA and vB is the number of decks in common between cardA and cardB 
 
 # Results
-The item-to-item approach generates score of similarity between a pair of cards. Higher the score is, more the cards are played in the same decks.
+## Principles
+The item-to-item approach generates score of similarity between a pair of cards. 
+The score depends of how much these two cards share the same decks.
 
+Here is a summary:
+  - The two cards are sharing most of their decks
+<table>
+  <tr>
+    <td></td>
+    <td colspan="2">Card 2</td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>Little played</td>
+    <td>Played a lot</td>
+  </tr>
+  <tr>
+    <td rowspan="2">Card 1</td>
+    <td>Little Played</td>
+    <td>Very high score</td>
+    <td>Low to high score</td>
+  </tr>
+  <tr>
+    <td rowspan="2">Card 1</td>
+    <td>Played a lot</td>
+    <td>Low to high score</td>
+    <td>Very high score</td>
+  </tr>
+</table>
+
+  - The two cards are sharing few or none of their decks
+
+
+
+
+## Example
 For example, let us consider the card called "Pia Nalaar". It is a red mana colored card.
 
 Here is two set of three recommendations for this card for Commander mode. The decks used for each set of recommendations are different. The first set is based only on full red colored decks, the second is based on red-black colored decks.
