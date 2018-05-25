@@ -105,7 +105,6 @@ Here is a summary:
     <td>Low to high score</td>
   </tr>
   <tr>
-    <td rowspan="2">Card 1</td>
     <td>Played a lot</td>
     <td>Low to high score</td>
     <td>Very high score</td>
