@@ -89,9 +89,11 @@ Here is a summary:
 <table>
   <tr>
     <td></td>
+    <td></td>
     <td colspan="2">Card 2</td>
   </tr>
   <tr>
+    <td></td>
     <td></td>
     <td>Little played</td>
     <td>Played a lot</td>
