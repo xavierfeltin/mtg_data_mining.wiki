@@ -160,7 +160,9 @@ Despite being a bit complex at first sight, Item-to_item approach is easy to exp
 
 Yet, the method requires a lot of processing for numerous data. So multi-threading and computing optimizations are important for production databases.
 
-The approach described here favors cards with similar support across the decks. So synergies between a new card and a old card often played will not be very promoted by this approach at the beginning. This new combination will appear a bit later when more decks will become available.
+The approach described here favors cards with similar support across the decks. As said in the [association rules](https://github.com/xavierfeltin/mtg_data_mining/wiki/Association-Rules) page, at least 80% of the cards are present in less than 10% of the decks. The remaining cards are structural cards such as lands with less impact on the game. This feature of Magic the gathering that make the application of this solution relevant.
+
+Despite that, synergies between a new card and an older card will not be very promoted by this approach at the beginning. This new combination will appear a bit later when more decks will become available, in other words when difference of support between the two cards will become smaller.
 
 # Webography
   - [Greg Linden, Brent Smith, Jeremy York, 2003,  Amazon.com Recommendations - Item-to-Item Collaborative Filtering](https://www.cs.umd.edu/~samir/498/Amazon-Recommendations.pdf)
