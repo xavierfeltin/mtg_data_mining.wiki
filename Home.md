@@ -8,5 +8,5 @@
       - [Association Rules](https://github.com/xavierfeltin/mtg_data_mining/wiki/Association-Rules)
       - [Collaborative Filtering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Collaborative-Filtering)
   - [Proof of concept](https://github.com/xavierfeltin/mtg_data_mining/wiki/Proof-of-concept)
-  - [Reproducing the results](https://github.com/xavierfeltin/mtg_data_mining/wiki/Reproduce-results)
+  - [Reproducing the results](https://github.com/xavierfeltin/mtg_data_mining/wiki/Reproducing-the-results)
   - [Conclusion and openings](https://github.com/xavierfeltin/mtg_data_mining/wiki/Conclusion-and-openings)
