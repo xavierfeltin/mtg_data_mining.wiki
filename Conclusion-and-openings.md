@@ -43,8 +43,8 @@ The power of a deck is linked to the interactions between the cards constituing 
 For these reasons, content similarity obtained from the LSA approach is an interesting metric to decide between two equal suggestions from the Item-To-Item algorithm. A stronger content similarity score may indicate a stronger interaction between the selected card and the suggested card. 
 
 # Openings
-  - Latent Semantic Analysis: this project only scratched the Latent Semantic Analysis field. Bag of Words was chosen for its simplicity to comprehend. Others models exist and may give better results.
+  - Latent Semantic Analysis: this project only scratched the Latent Semantic Analysis field. Bag of Words was chosen for its simplicity to comprehend. Others models exist and may give better results. However, first results obtained in this project are already relevant.
   - Association rules: this area is huge and the present results are not really satisfying. (master the number and length of rules, exploit the rules in an recommendaiton system)
-  - Collaborative filtering: there is still need to perform some tests on a bigger decks database to criticize the suggestions performed by this approach.
-  - Magic websites: integrate these approaches into an actual Magic decks's building website
+  - Collaborative filtering: interesting card recommendations on a sample decks database. Next step should be to try an integration with production data.
+  - Scaling to obtain recommendations not for a one card but for a set of cards
   - ...
