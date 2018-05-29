@@ -45,6 +45,5 @@ For these reasons, content similarity obtained from the LSA approach is an inter
 # Openings
   - Latent Semantic Analysis: this project only scratched the Latent Semantic Analysis field. Bag of Words was chosen for its simplicity to comprehend. Others models exist and may give better results. However, first results obtained in this project are already relevant.
   - Association rules: this area is huge and the present results are not really satisfying. (master the number and length of rules, exploit the rules in an recommendaiton system)
-  - Collaborative filtering: interesting card recommendations on a sample decks database. Next step should be to try an integration with production data.
-  - Scaling to obtain recommendations not for a one card but for a set of cards
-  - ...
+  - Collaborative filtering: interesting single card recommendations on a sample decks database. Next step should be to try an integration with production data.
+  - Top N recommendations: obtain recommendations not for a one card but depending of already selected cards by the player
