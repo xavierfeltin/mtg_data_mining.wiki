@@ -1,9 +1,10 @@
 # Magic the Gathering: recommendation system
   - [Magic the gathering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Magic-the-gathering)
   - [Recommendation system](https://github.com/xavierfeltin/mtg_data_mining/wiki/Recommendation-system)
-  - [Recommendation system and Magic the Gathering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Project)
 
-Part 1: card recommendations
+## Part 1: card recommendations
+
+  - [Recommendation system and Magic the Gathering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Project)
   - Approaches
     - Based on cards content: [Latent Semantic Analysis](https://github.com/xavierfeltin/mtg_data_mining/wiki/Latent-Semantic-Analysis)
     - Based on [cards selection](https://github.com/xavierfeltin/mtg_data_mining/wiki/Card-selection): 
@@ -13,5 +14,5 @@ Part 1: card recommendations
   - [Reproducing the results](https://github.com/xavierfeltin/mtg_data_mining/wiki/Reproducing-the-results)
   - [Conclusion and openings](https://github.com/xavierfeltin/mtg_data_mining/wiki/Conclusion-and-openings)
 
-Part 2: deck recommendations
+## Part 2: deck recommendations
   - Top N recommendations
