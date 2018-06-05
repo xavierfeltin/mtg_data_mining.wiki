@@ -15,4 +15,4 @@
   - [Conclusion and openings](https://github.com/xavierfeltin/mtg_data_mining/wiki/Conclusion-and-openings)
 
 ## Part 2: deck recommendations
-  - Top N recommendations
+  - [Top N recommendations](https://github.com/xavierfeltin/mtg_data_mining/wiki/Deck-recommendations)
