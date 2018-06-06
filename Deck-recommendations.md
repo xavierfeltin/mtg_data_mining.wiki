@@ -13,6 +13,8 @@ The main idea is to consider a player's deck as a shopping basket. From this, to
 
 To help the player to choose his next card, the model provides N cards that have obtained the best scores from the model. Each time the player adds a card to his deck, the model will provide N new recommendations that are relevant for the player for choosing the next card.
 
+This model can be used to get recommendations around a set of few cards to know how with which cards they may be played with.
+
 ## Difference from part 1
 The first part of this project was to recommend a card based on the text or the selection of other players. It does not take into account previous cards selected by a player.
 
