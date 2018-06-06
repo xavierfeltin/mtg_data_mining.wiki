@@ -16,3 +16,5 @@
 
 ## Part 2: deck recommendations
   - [Top N recommendations](https://github.com/xavierfeltin/mtg_data_mining/wiki/Deck-recommendations)
+  - Approaches
+    - Item k-nearest-neighbors (ItemKNN)
