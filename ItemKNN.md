@@ -2,6 +2,26 @@
 ItemKNN directly takes advantage of the work already done on the [collaborative filtering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Collaborative-Filtering) approaches in the first part of this project.
 
 ## Approach
+First, [ItemKNN](https://github.com/xavierfeltin/mtg_data_mining/blob/master/bibliography/collaborative_filtering/2004_Item_Based_Top_N_Recommendation_Algorithm.pdf) builds a matrix with the rating of the users on the different items of the catalog.
+
+|  | ItemA  | ItemB | ItemC |
+| ------------- | ------------- | ------------- |------------- |
+| User1  | 0  | 4 | 3 |
+| User2 | 1  | 5  | 3 |
+| User3 | 2  | 4 | 4 |
+
+From there, it deduces a similarity matrix. It is the same matrix described in the [collaborative filtering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Collaborative-Filtering) page. For each pair of items bought together a similarity score is computed. 
+
+The publication presents different models with variations to compute the similarity between two items (only the cosine distance was used in the first part of this project)
+
+### [Cosine distance](https://en.wikipedia.org/wiki/Cosine_similarity)
+### Conditional Probability-Based Similarity
+![Conditional Probability](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/itemknn_equation_conditional_probability.png)
+
+With these two models, two normalization of the data are presented:
+
+
+## Application to Magic the Gathering
 
 ## Models comparison
 
