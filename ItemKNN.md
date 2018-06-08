@@ -72,7 +72,7 @@ The users x items matrix with the ratings scores may be transposed as following:
 
 The approach is applied as such with the processing of similarity scores between items, the selection of the k-nearest-neighbors for each item and the recommendation of the top N cards based on the current selection of cards by the player to build a new deck.
 
-## Models comparison
+## Comparison of models
 From the publication, the following similarity models have been implemented:
   - Cosine similarity:
      - Vanilla 
