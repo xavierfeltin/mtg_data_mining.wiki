@@ -12,6 +12,8 @@ First, [ItemKNN](https://github.com/xavierfeltin/mtg_data_mining/blob/master/bib
 
 From there, it deduces a similarity matrix. It is the same matrix described in the [collaborative filtering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Collaborative-Filtering) page. For each pair of items bought together a similarity score is computed. 
 
+Then the k-nearest-neighbors of each item are kept (k highest scores for each item). Lastly, the model will be confronted with the current shopping cart to obtain the top N recommendations for the user.
+
 The publication presents different models with variations to compute the similarity between two items (only the cosine distance was used in the first part of this project)
 
 ### [Cosine distance](https://en.wikipedia.org/wiki/Cosine_similarity)
@@ -67,6 +69,8 @@ The users x items matrix with the ratings scores may be transposed as following:
 | Deck1  | 0  | 1 | 1 |
 | Deck2 | 1  | 0  | 0 |
 | Deck3 | 1  | 1 | 1 |
+
+The approach is applied as such with the processing of similarity scores between items, the selection of the k-nearest-neighbors for each item and the recommendation of the top N cards based on the current selection of cards by the player to build a new deck.
 
 ## Models comparison
 
