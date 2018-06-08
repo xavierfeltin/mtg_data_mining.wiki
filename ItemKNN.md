@@ -16,6 +16,8 @@ The publication presents different models with variations to compute the similar
 
 ### [Cosine distance](https://en.wikipedia.org/wiki/Cosine_similarity)
 ### Conditional Probability-Based Similarity
+This model is based on the support of two individual cards (i and j) and the support of the two cards together (ij).
+The support of the second card as a coefficient between 0 and 1 to parameter the model. In the publication, this coefficient is set to 0.5.
 ![Conditional Probability](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/itemknn_equation_conditional_probability.png)
 
 With these two models, two normalization of the data are presented:
