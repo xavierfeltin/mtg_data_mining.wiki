@@ -23,7 +23,30 @@ The support of the second card as a coefficient between 0 and 1 to parameter the
 
 ![Conditional Probability](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/itemknn_equation_conditional_probability.png)
 
-With these two models, two normalization of the data are presented:
+With these two models, two normalization of the data are presented: row and similarity normalizations.
+
+#### Row normalization
+In order to reduce the contribution of users with many items over the contribution of users with fewer items, the ranking scores are normalized for each user. This treatment is performed before computing the similarity scores with a cosine or a conditional probability model.
+
+Thus, the precedent matrix becomes (normalization by row):
+
+|  | ItemA  | ItemB | ItemC |
+| ------------- | ------------- | ------------- |------------- |
+| User1  | 0  | 4/7 | 3/7 |
+| User2 | 1/9  | 5/9  | 3/9 |
+| User3 | 2/10  | 4/10 | 4/10 |
+
+### Similarity score normalization
+This normalization is applied to reduce the fact that the similarity scores between an item and its k most similar items can be scaled differently from an item to another. The scaling issue is coming from the fact that the neighborood of each items is more or less densely populated.
+
+Thus, the smiliarity score matrix becomes (normalization by column):
+
+|  | ItemA  | ItemB | ItemC |
+| ------------- | ------------- | ------------- |------------- |
+| ItemA | 1.0/2.1  | 0.6/2.3 | 0.5/2.2 |
+| itemB | 0.6/2.1  | 1.0/2.3  | 0.7/2.2 |
+| ItemC | 0.5/2.1  | 0.7/2.3 | 1.0/2.2 |
+
 
 
 ## Application to Magic the Gathering
