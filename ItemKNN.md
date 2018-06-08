@@ -15,9 +15,12 @@ From there, it deduces a similarity matrix. It is the same matrix described in t
 The publication presents different models with variations to compute the similarity between two items (only the cosine distance was used in the first part of this project)
 
 ### [Cosine distance](https://en.wikipedia.org/wiki/Cosine_similarity)
+This model is based on the direction of the vectors representing the two cards (i and j). The vectors contain 0 if the item has not been rated by an user or the rating score given by the user to this item.
+
 ### Conditional Probability-Based Similarity
 This model is based on the support of two individual cards (i and j) and the support of the two cards together (ij).
 The support of the second card as a coefficient between 0 and 1 to parameter the model. In the publication, this coefficient is set to 0.5.
+
 ![Conditional Probability](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/itemknn_equation_conditional_probability.png)
 
 With these two models, two normalization of the data are presented:
