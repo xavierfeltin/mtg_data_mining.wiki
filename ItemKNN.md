@@ -55,9 +55,18 @@ Thus, the smiliarity score matrix becomes (normalization by column):
 | itemB | 0.6/2.1  | 1.0/2.3  | 0.7/2.2 |
 | ItemC | 0.5/2.1  | 0.7/2.3 | 1.0/2.2 |
 
-
-
 ## Application to Magic the Gathering
+This approach is transposed to Magic the Gathering by considering decks and cards instead of users and items. We consider here only if a card has been selected or not by a player in a deck.
+
+Consequently, each deck is considered as an independent user. The rating score is 1 if the deck contains the card and 0 otherwise.
+
+The users x items matrix with the ratings scores may be transposed as following:
+
+|  | CardA  | CardB | CardC |
+| ------------- | ------------- | ------------- |------------- |
+| Deck1  | 0  | 1 | 1 |
+| Deck2 | 1  | 0  | 0 |
+| Deck3 | 1  | 1 | 1 |
 
 ## Models comparison
 
