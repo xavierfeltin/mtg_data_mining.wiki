@@ -39,6 +39,13 @@ Thus, the precedent matrix becomes (normalization by row):
 ### Similarity score normalization
 This normalization is applied to reduce the fact that the similarity scores between an item and its k most similar items can be scaled differently from an item to another. The scaling issue is coming from the fact that the neighborood of each items is more or less densely populated.
 
+Here, an example of a similarity score matrix computed with the cosine model:
+|  | ItemA  | ItemB | ItemC |
+| ------------- | ------------- | ------------- |------------- |
+| ItemA | 1.0  | 0.6 | 0.5 |
+| itemB | 0.6  | 1.0  | 0.7 |
+| ItemC | 0.5 | 0.7 | 1.0 |
+
 Thus, the smiliarity score matrix becomes (normalization by column):
 
 |  | ItemA  | ItemB | ItemC |
