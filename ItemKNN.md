@@ -74,14 +74,17 @@ The approach is applied as such with the processing of similarity scores between
 
 ## Models comparison
 From the publication, the following similarity models have been implemented:
-  - Cosine similarity with a normalization of: 
-     - similarity scores
-     - selection rows and similarity scores
+  - Cosine similarity:
+     - Vanilla 
+     - With the normalization of: 
+       - similarity scores
+       - decks and similarity scores
   - Conditional Probability-Based Similarity with a normalization of:
-     - similarity scores
-     - selection rows and similarity scores
+     - With the normalization of: 
+       - similarity scores
+       - decks and similarity scores
 
-An experimental model has been added by adding a multiplicating coefficint to the cosine model equals to the textual similarity of the two cards processed with [LSA](https://github.com/xavierfeltin/mtg_data_mining/wiki/Latent-Semantic-Analysis). The objective is to take into consideration another information about the cards to see if there may be a correlation and so if it may improve the model.
+An experimental model has been added by adding a multiplier coefficient to the cosine model equals to the textual similarity of the two cards processed with [LSA](https://github.com/xavierfeltin/mtg_data_mining/wiki/Latent-Semantic-Analysis). The objective is to take into consideration another information about the cards to see if there may be a correlation and so improve the model.
 
 ## Results
 
