@@ -100,9 +100,9 @@ The first one is the Hit Rate (HR). It measures how many times the model has bee
 The second one is the Average Reciprocal Hit Rank (ARHR). It measures in which position among the N recommendations, the card in the testing set has been recommended for each deck. A score of 1.0 means all the cards have been recommended in the first position.
 
 ### Statistics
-The HR and ARHR indicators used to compare the different models between them is the mean over 20 runs. At each run, different random training and testing sets are created.
+The values of the HR and ARHR indicators used to compare the different models between them are the mean over 20 runs. At each run, different random training and testing sets are created.
 
-To measure the significance of the quality difference between two models, the [paired t-test](www.statstutor.ac.uk/resources/uploaded/paired-t-test.pdf) has been applied with a [Bonferroni correction](http://hamelg.blogspot.com/2015/11/python-for-data-analysis-part-16_23.html).
+To measure the significance at 95% of the difference of performance between two models, the [paired t-test](www.statstutor.ac.uk/resources/uploaded/paired-t-test.pdf) has been applied with a [Bonferroni correction](http://hamelg.blogspot.com/2015/11/python-for-data-analysis-part-16_23.html).
 
 ### Results
 
