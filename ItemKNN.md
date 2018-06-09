@@ -131,6 +131,7 @@ Legend
             <td>
   <ul>
   <li> cos: cosine similarity </li>
+  <li> cos+lsa: cosine similarity plus LSA </li>
   <li> proba: conditional probability-based similarity </li>
   <li> D: normalization applied on decks (row) </li>
   <li> S: normalization applied on item x item similarity scores (column) </li>
