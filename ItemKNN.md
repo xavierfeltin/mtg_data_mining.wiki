@@ -105,22 +105,40 @@ The values of the HR and ARHR indicators used to compare the different models be
 To measure the significance at 95% of the difference of performance between two models, the [paired t-test](www.statstutor.ac.uk/resources/uploaded/paired-t-test.pdf) has been applied with a [Bonferroni correction](http://hamelg.blogspot.com/2015/11/python-for-data-analysis-part-16_23.html).
 
 ### Results
+Legend
 
-Legend for decks groups:
-  - 1: Legacy Blue Black Red
-  - 2: Legacy White Blue Black Red Green
-  - 3: Legacy White Blue Black Green
-  - 4: Pauper Red
-  - 5: Pauper White Blue Black Red Green
-  - 6: Commander Red
-  - 7: Commander White Blue Black Green
-  - 8: Commander Blue Black Red
-
-Legend for models:
-  - cos: cosine similarity
-  - proba: conditional probability-based similarity
-  - D: normalization applied on decks (row)
-  - S: normalization applied on item x item similarity scores (column)
+<table>
+    <thead>
+        <tr>
+            <th>Decks Groups</th>
+            <th>Models</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td>
+  <ul>
+  <li> 1: Legacy Blue Black Red </li>
+  <li> 2: Legacy White Blue Black Red Green </li>
+  <li> 3: Legacy White Blue Black Green </li>
+  <li> 4: Pauper Red </li>
+  <li> 5: Pauper White Blue Black Red Green </li>
+  <li> 6: Commander Red </li>
+  <li> 7: Commander White Blue Black Green </li>
+  <li> 8: Commander Blue Black Red </li>
+  </ul>
+            </td>
+            <td>
+  <ul>
+  <li> cos: cosine similarity </li>
+  <li> proba: conditional probability-based similarity </li>
+  <li> D: normalization applied on decks (row) </li>
+  <li> S: normalization applied on item x item similarity scores (column) </li>
+  </ul>
+            </td>
+        </tr>
+    </tbody>
+</table>
 
 HR with 95% of confidence:
 
