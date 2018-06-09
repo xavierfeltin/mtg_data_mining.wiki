@@ -86,6 +86,26 @@ From the publication, the following similarity models have been implemented:
 
 An experimental model has been added by adding a multiplier coefficient to the cosine model equals to the textual similarity of the two cards processed with [LSA](https://github.com/xavierfeltin/mtg_data_mining/wiki/Latent-Semantic-Analysis). The objective is to take into consideration another information about the cards to see if there may be a correlation and so improve the model.
 
+The decks are grouped by mode and colors as described in the [proof of concept page](https://github.com/xavierfeltin/mtg_data_mining/wiki/Proof-of-concept).
+
+### Validation and indicators
+To validate and measure the quality of a recommendation model, the decks are separated in two:
+  - A card is randomly taken out of the deck and put in a testing set
+  - The rest of the deck is used as the training set
+
+The publication defines two indicators to measure the quality of a model. 
+
+The first one is the Hit Rate (HR). It measures how many times the model has been able to recommend the missing card in the testing set for each deck. A score of 1.0 means for all the decks the missing card has been recommended among the N recommendations.
+
+The second one is the Average Reciprocal Hit Rank (ARHR). It measures in which position among the N recommendations, the card in the testing set has been recommended for each deck. A score of 1.0 means all the cards have been recommended in the first position.
+
+### Statistics
+The HR and ARHR indicators used to compare the different models between them is the mean over 20 runs. At each run, different random training and testing sets are created.
+
+To measure the significance of the quality difference between two models, the [paired t-test](www.statstutor.ac.uk/resources/uploaded/paired-t-test.pdf) has been applied with a [Bonferroni correction](http://hamelg.blogspot.com/2015/11/python-for-data-analysis-part-16_23.html).
+
+
+
 ## Results
 
 ## Webography
