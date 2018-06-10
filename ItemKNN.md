@@ -143,16 +143,16 @@ Legend
 
 Structure of the studied data sets:
 
-| Deck groups | Nb of decks | Nb of cards | Nb of cards in decks | Density |
+| Deck groups | Nb of decks | Nb of cards | Nb of cards per deck | Density |
 | ------------- | ------------- | ------------- |------------- |
-|1 |0 |0 |0 |
-|2 |0 |0 |0 |
-|3 |0 |0 |0 |
-|4 |0 |0 |0 |
-|5 |0 |0 |0 |
-|6 |0 |0 |0 |
-|7 |0 |0 |0 |
-|8 |0 |0 |0 |
+|1 |332|373 |29 |7.67%|
+|2 |329 |623 |28 |4.56%|
+|3 |377 |518 |33 |6.33%|
+|4 |237 |116 |18 |15.31%|
+|5 |410 |355 |28 |6.33%|
+|6 |269 |661 |69 |10.49%|
+|7 |202 |635 |98 |15.43%|
+|8 |338 |668 |95 |14.15%|
 
 HR of each model against all studied data sets with 95% of confidence:
 
