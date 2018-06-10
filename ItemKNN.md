@@ -126,6 +126,8 @@ Legend
   <li> 6: Commander Red </li>
   <li> 7: Commander White Blue Black Green </li>
   <li> 8: Commander Blue Black Red </li>
+  <li> 9: Legacy Blue Black Red Green </li>
+  <li> 10: Vintage White Blue Black Red Green </li>
   </ul>
             </td>
             <td>
@@ -153,6 +155,8 @@ Structure of the studied data sets:
 |6 |269 |661 |69 |10.49%|
 |7 |202 |635 |98 |15.43%|
 |8 |338 |668 |95 |14.15%|
+|9 |1326|485 |31 |6.45%|
+|10 |2816 |776 |39 |5.01%|
 
 HR of each model against all studied data sets with 95% of confidence:
 _in bold the best scores at 95% of confidence_
@@ -168,6 +172,9 @@ _in bold the best scores at 95% of confidence_
 |6 |0,451|**0,48**|0,464|0,438|**0,472**|0,462|0,013|0,022|
 |7 |**0,728**|**0,74**|**0,735**|0,694|0,714|0,713|0,01|0,014|
 |8 |0,66|0,646|0,65|0,647|**0,669**|**0,672**|0,007|0,014|
+|9 |0,751|0,802|0,789|0,76|**0.806**|0.794|0,091|0,117|
+|10 |0,66|**0,701**|**0,699**|0,66|**0.7**|0.68|0,074|0,094|
+
 
 ARHR of each model against all studied data sets with 95% of confidence:
 _in bold the best scores at 95% of confidence_
@@ -183,6 +190,8 @@ _in bold the best scores at 95% of confidence_
 |6 | 0,298 | **0,326**| 0,314 | 0,288 | 0,316 | 0,305 | 0,009 | 0,013 |
 |7 | **0,62** | **0,629**| **0,625** | 0,585 | 0,608 | 0,607 | 0,007| 0,009 |
 |8 | **0,528**| 0,519| 0,52 | 0,501| **0,527** | **0,528** | 0,004 | 0,008 |
+|9 |0,638|**0,677**|0,668|0,636|0.671|0.662|0,057|0,075|
+|10 |0,471|**0,495**|**0.495**|0,467|0.486|0.479|0,049|0,061|
 
 The cosine similarity approach modelizes better the studied data sets. The probability based approach is counter performing compared to the results obtained in the publication. It may be due to the fact that card decks have a standardized structure.
 
