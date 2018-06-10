@@ -159,7 +159,7 @@ Structure of the studied data sets:
 |10 |2816 |776 |39 |5.01%|
 
 HR of each model against all studied data sets with 95% of confidence:
-_in bold the best scores at 95% of confidence_
+(_in bold the best scores at 95% of confidence_)
 
 | |cos | cos | cos | cos+lsa | cos+lsa | cos+lsa | proba | proba |
 | ------------- | ------------- | ------------- |------------- |------------- |------------- |------------- |------------- |------------- |
@@ -177,7 +177,7 @@ _in bold the best scores at 95% of confidence_
 
 
 ARHR of each model against all studied data sets with 95% of confidence:
-_in bold the best scores at 95% of confidence_
+(_in bold the best scores at 95% of confidence_)
 
 | |cos | cos | cos | cos+lsa | cos+lsa | cos+lsa | proba | proba |
 | ------------- | ------------- | ------------- |------------- |------------- |------------- |------------- |------------- |------------- |
@@ -215,8 +215,7 @@ We are expecting some of the other cards in the top 10 recommendations made by t
 ![Example deck](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/recommendations_deck_cosine_model.png)
 
 The top 10 recommendations made by the model are as follows:
-
-_in bold recommended cards matching the original deck_
+(_in bold recommended cards matching the original deck_)
 
 | Ranking | Multiverseid | Card's name |
 | ------------- | ------------- | ------------- |
