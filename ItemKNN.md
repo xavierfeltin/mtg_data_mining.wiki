@@ -154,7 +154,7 @@ Structure of the studied data sets:
 |7 |0 |0 |0 |
 |8 |0 |0 |0 |
 
-HR with 95% of confidence:
+HR of each model against all studied data sets with 95% of confidence:
 
 | |cos | cos | cos | cos+lsa | cos+lsa | cos+lsa | proba | proba |
 | ------------- | ------------- | ------------- |------------- |------------- |------------- |------------- |------------- |------------- |
@@ -168,7 +168,7 @@ HR with 95% of confidence:
 |7 |**0,728**|**0,74**|**0,735**|0,694|0,714|0,713|0,01|0,014|
 |8 |0,66|0,646|0,65|0,647|**0,669**|**0,672**|0,007|0,014|
 
-ARHR with 95% of confidence:
+ARHR of each model against all studied data sets with 95% of confidence:
 
 | |cos | cos | cos | cos+lsa | cos+lsa | cos+lsa | proba | proba |
 | ------------- | ------------- | ------------- |------------- |------------- |------------- |------------- |------------- |------------- |
