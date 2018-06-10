@@ -202,6 +202,36 @@ Since the density of the neighborood for two cards may be really different, as e
 The experimental coefficient based on the card's textual information adds a small gain on the HR indicator. The ARHR indicator is a bit under the best score but the ranking of recommendatiions is still consistent. The model takes a bit longer to process due to the computing of the LSA but it does not impact the processing of the top N recommendations afterwards.
 
 ## Recommendation results
+Here is an example of recommendations obtained with the cosine+lsa model corrected with decks and similarity scores normalization.
+
+For this example, the deck is coming from [deckstat.net](https://deckstats.net/decks/629/1008688-czech-pile/en) website (a different source from MTGDeck decks). It is a Legacy Blue Black Red Green deck. The recommendations were processed with the model training with the equivalent deck database from MTGDeck.
+
+Two important facts:
+  - The cards for this deck are present in the deck database 
+  - The deck is not present as such in the training database
+
+In yellow, the cards already selected by the player to build his deck.
+We are expecting some of the other cards in the top 10 recommendations made by the model.  
+![Example deck](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/recommendations_deck_cosine_model.png)
+
+The top 10 recommendations made by the model are as follows:
+_in bold recommended cards matching the original deck_
+
+| Ranking | Multiverseid | Card's name |
+| ------------- | ------------- | ------------- |
+| 1| 228255 | Flusterstorm|
+| **2** | **386627** | **Polluted Delta**|
+|**3**|**190393**|**Scalding Tarn**|
+|**4**|**886**|**Underground Sea**|
+|5|376559|Toxic Deluge|
+|**6**|**878**|**Badlands**|
+|**7**|**887**|**Volcanic Island**|
+|**8**|**884**|**Tropical Island**|
+|9|3915|Hydroblast|
+|10|879|Bayou|
+
+In green, the recommendations matching the original deck:
+![top 10 recommendations](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/results_recommendations_deck_cosine_model.png)
 
 ## Webography
 [Mukund Deshpande and George Karypis. 2004. Item-based top-N recommendation algorithms. ACM Trans. Inf. Syst. 22, 1 (January 2004), 143-177](https://github.com/xavierfeltin/mtg_data_mining/blob/master/bibliography/collaborative_filtering/2004_Item_Based_Top_N_Recommendation_Algorithm.pdf)
