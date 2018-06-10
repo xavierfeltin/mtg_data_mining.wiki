@@ -155,6 +155,7 @@ Structure of the studied data sets:
 |8 |338 |668 |95 |14.15%|
 
 HR of each model against all studied data sets with 95% of confidence:
+_in bold the best scores at 95% of confidence_
 
 | |cos | cos | cos | cos+lsa | cos+lsa | cos+lsa | proba | proba |
 | ------------- | ------------- | ------------- |------------- |------------- |------------- |------------- |------------- |------------- |
@@ -169,6 +170,7 @@ HR of each model against all studied data sets with 95% of confidence:
 |8 |0,66|0,646|0,65|0,647|**0,669**|**0,672**|0,007|0,014|
 
 ARHR of each model against all studied data sets with 95% of confidence:
+_in bold the best scores at 95% of confidence_
 
 | |cos | cos | cos | cos+lsa | cos+lsa | cos+lsa | proba | proba |
 | ------------- | ------------- | ------------- |------------- |------------- |------------- |------------- |------------- |------------- |
@@ -182,10 +184,13 @@ ARHR of each model against all studied data sets with 95% of confidence:
 |7 | **0,62** | **0,629**| **0,625** | 0,585 | 0,608 | 0,607 | 0,007| 0,009 |
 |8 | **0,528**| 0,519| 0,52 | 0,501| **0,527** | **0,528** | 0,004 | 0,008 |
 
+The cosine similarity model seems more able to modelize the studied data sets. Contraty to the similarity score normalization, the row normalization does not add a significant gain. This is due to the fact card decks follow particular game rules depending of the mode. Two of these rules are the number of cards for the deck (100 in Commander and usually 60 cards for the other modes) and how many times a same card can be used in a deck (usually maximum 4 times).
+
+Since the density of the neighborood for two cards may be really different, as expected the normalization of the similarity score has a bigger impact on the indicators.
+
+The experimental coefficient based on the card's textual information add a small gain. The model takes a bit longer to process due to the computing of the LSA but it does not impact the processing of the top N recommendations afterwards.
 
 ## Recommendation results
-
-
 
 ## Webography
 [Mukund Deshpande and George Karypis. 2004. Item-based top-N recommendation algorithms. ACM Trans. Inf. Syst. 22, 1 (January 2004), 143-177](https://github.com/xavierfeltin/mtg_data_mining/blob/master/bibliography/collaborative_filtering/2004_Item_Based_Top_N_Recommendation_Algorithm.pdf)
