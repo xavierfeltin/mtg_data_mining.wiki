@@ -143,7 +143,7 @@ Legend
 
 Structure of the studied data sets:
 
-| Deck groups | Number of decks | Number of cards | Density |
+| Deck groups | Nb of decks | Nb of cards | Nb of cards in decks | Density |
 | ------------- | ------------- | ------------- |------------- |
 |1 |0 |0 |0 |
 |2 |0 |0 |0 |
