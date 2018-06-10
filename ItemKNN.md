@@ -199,7 +199,7 @@ Contrary to the similarity score normalization, the row normalization does not a
 
 Since the density of the neighborood for two cards may be really different, as expected the normalization of the similarity score has a bigger impact on the indicators.
 
-The experimental coefficient based on the card's textual information adds a small gain. The model takes a bit longer to process due to the computing of the LSA but it does not impact the processing of the top N recommendations afterwards.
+The experimental coefficient based on the card's textual information adds a small gain on the HR indicator. The ARHR indicator is a bit under the best score but the ranking of recommendatiions is still consistent. The model takes a bit longer to process due to the computing of the LSA but it does not impact the processing of the top N recommendations afterwards.
 
 ## Recommendation results
 
