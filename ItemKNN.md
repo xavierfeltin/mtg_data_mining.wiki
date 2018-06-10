@@ -141,17 +141,18 @@ Legend
     </tbody>
 </table>
 
-Data sets
-| |Number of decks | Number of cards | Density |
+Structure of the studied data sets:
+
+| Deck groups | Number of decks | Number of cards | Density |
 | ------------- | ------------- | ------------- |------------- |
-|1 | | | |
-|2 | | | |
-|3 | | | |
-|4 | | | |
-|5 | | | |
-|6 | | | |
-|7 | | | |
-|8 | | | |
+|1 |0 |0 |0 |
+|2 |0 |0 |0 |
+|3 |0 |0 |0 |
+|4 |0 |0 |0 |
+|5 |0 |0 |0 |
+|6 |0 |0 |0 |
+|7 |0 |0 |0 |
+|8 |0 |0 |0 |
 
 HR with 95% of confidence:
 
@@ -169,7 +170,7 @@ HR with 95% of confidence:
 
 ARHR with 95% of confidence:
 
-| |cos | cos | cos | cos+lsa | cos+lsa | cos+lsa | proba | proba
+| |cos | cos | cos | cos+lsa | cos+lsa | cos+lsa | proba | proba |
 | ------------- | ------------- | ------------- |------------- |------------- |------------- |------------- |------------- |------------- |
 | | - |S|D,S|-|S|D,S|-|D,S|
 |1 | 0,564 | **0,596** | **0,599** | 0,556 | 0,584 | 0,589 | 0,101 | 0,151 |
