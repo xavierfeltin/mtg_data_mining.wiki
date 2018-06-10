@@ -233,6 +233,9 @@ _in bold recommended cards matching the original deck_
 In green, the recommendations matching the original deck:
 ![top 10 recommendations](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/results_recommendations_deck_cosine_model.png)
 
+The other recommended cards:
+![Other recommendations](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/other_results_recommendations_deck_cosine_model.png)
+
 ## Webography
 [Mukund Deshpande and George Karypis. 2004. Item-based top-N recommendation algorithms. ACM Trans. Inf. Syst. 22, 1 (January 2004), 143-177](https://github.com/xavierfeltin/mtg_data_mining/blob/master/bibliography/collaborative_filtering/2004_Item_Based_Top_N_Recommendation_Algorithm.pdf)
 
