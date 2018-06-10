@@ -184,7 +184,9 @@ _in bold the best scores at 95% of confidence_
 |7 | **0,62** | **0,629**| **0,625** | 0,585 | 0,608 | 0,607 | 0,007| 0,009 |
 |8 | **0,528**| 0,519| 0,52 | 0,501| **0,527** | **0,528** | 0,004 | 0,008 |
 
-The cosine similarity model seems more able to modelize the studied data sets. Contraty to the similarity score normalization, the row normalization does not add a significant gain. This is due to the fact card decks follow particular game rules depending of the mode. Two of these rules are the number of cards for the deck (100 in Commander and usually 60 cards for the other modes) and how many times a same card can be used in a deck (usually maximum 4 times).
+The cosine similarity approach modelizes better the studied data sets. The probability based approach is counter performing compared to the results obtained in the publication. It may be due to the fact that card decks have a standardized structure.
+
+Contraty to the similarity score normalization, the row normalization does not add a significant gain. This is due to the fact card decks follow particular game rules depending of the mode. Two of these rules are the number of cards for the deck (100 in Commander and usually 60 cards for the other modes) and how many times a same card can be used in a deck (usually maximum 4 times).
 
 Since the density of the neighborood for two cards may be really different, as expected the normalization of the similarity score has a bigger impact on the indicators.
 
