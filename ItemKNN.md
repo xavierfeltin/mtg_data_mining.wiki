@@ -236,6 +236,23 @@ In green, the recommendations matching the original deck:
 The other recommended cards:
 ![Other recommendations](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/other_results_recommendations_deck_cosine_model.png)
 
+The input is a full deck without the "Land" cards (used to provide Mana to cast different special effects). A Magic player at this point of deck building starts searching which "Land" cards should go with his deck. 
+
+The suggested cards are interesting since most of them are "Lands". Consequently, the model takes into account the cards and their numbers set as input for making its recommendations.
+
+The model's recommendations match most of the choices made in the original deck. This can be interpreted as the player who built the example deck made relevant choices with the Magic meta-game used to train the model.
+
+## Conclusion
+This model for Top N recommendations based on collaborative filtering provides results taking into account the cards and their numbers set as input.
+
+It is necessary to be careful with the data used to train the model since they need to reflect the current meta-game to provide relevant recommendations. The recommendations are directly based on other players decks used to train the ùmodel.
+
+In a production environment, the recommendation algorithm needs to be improved (lighter data structure, cython, ...) for models with more cards (above 1500/2000 cards) since it can take a few seconds to process.
+
+The surprise came from the performance of the cosine similarity model cmpared to the probability based model. This can be partially explained with the binary format of the data (selected / not selected) and the standards (number of cards per deck).
+
+Other models exist, it will be interesting to know what data they will be able to dig and process, and how they will perform.
+
 ## Webography
 [Mukund Deshpande and George Karypis. 2004. Item-based top-N recommendation algorithms. ACM Trans. Inf. Syst. 22, 1 (January 2004), 143-177](https://github.com/xavierfeltin/mtg_data_mining/blob/master/bibliography/collaborative_filtering/2004_Item_Based_Top_N_Recommendation_Algorithm.pdf)
 
