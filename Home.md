@@ -18,3 +18,4 @@
   - [Top N recommendations](https://github.com/xavierfeltin/mtg_data_mining/wiki/Deck-recommendations)
   - Approaches
     - [Item k-nearest-neighbors](https://github.com/xavierfeltin/mtg_data_mining/wiki/ItemKNN) (ItemKNN)
+    - [Bayesian Personalized Ranking](https://github.com/xavierfeltin/mtg_data_mining/wiki/BPR-KNN) (BPR-KNN)
