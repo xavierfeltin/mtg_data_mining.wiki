@@ -7,7 +7,7 @@ The criterion is derived from a Bayesian analysis of the personalized ranking pr
 
 ## Approach
 ### A bit about [Bayesian statistics](https://www.analyticsvidhya.com/blog/2016/06/bayesian-statistics-beginners-simple-english/)
-Bayesian statistics is a tool to update their beliefs upon new evidence. 
+Bayesian statistics is a tool to update the belief upon a new evidence. 
 
 Let's consider a coin tossed several times and we count the number of heads and tails.
 
@@ -15,7 +15,7 @@ Frequentist probabilities are usually answering this kind of questions:
 "What is the probability of 4 heads out of 9 tosses(D) given the fairness of coin (θ)?"
 
 Bayesian statistics will prefer to answer to this kind of questions:
-Given an outcome (D) what is the probability of coin being fair (θ=0.5) ?
+Given an outcome what is the probability of coin being fair (θ=0.5) ?
 
 To answer this question, the Bayesian are using the following information:
   - The prior (actual belief): how much do we consider the coin being fair depending of what I already know about this coin ?
@@ -26,12 +26,12 @@ They obtain from these information:
 
 This can be sum up with the following formula (Bayes theorem):
 P(θ|D)=(P(D|θ) X P(θ))/P(D), with
-  - θ the fairness of the coin (parameter)
-  - D the number of heads obtained 
-  - p(D): the evidence
+  - θ the supposed degree of fairness of the coin (parameter)
+  - D the number of heads obtained (outcome)
   - p(θ): the prior
+  - p(D): the probability to obtain D (evidence)
   - p(D|θ): how likely is seeing D taking into account our actual belief of θ (likelyhood function)
-  - p(θ|D): the posterior
+  - p(θ|D): our new belief about the fairness of the coin (the posterior)
 
 ### BPR approach
 
