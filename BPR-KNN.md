@@ -9,15 +9,31 @@ The criterion is derived from a Bayesian analysis of the personalized ranking pr
 ### A bit about [Bayesian statistics](https://www.analyticsvidhya.com/blog/2016/06/bayesian-statistics-beginners-simple-english/)
 Bayesian statistics is a tool to update their beliefs upon new evidence. 
 
-A common example to illustrate: two teams A and B are facing each other in a match. A won already 4 times over B. B won only one time. If you bet on a team, you will probably bet on A. Now, the only time B won, it was raining. Moreover, the weathercaster said tomorrow for the new match between A and B, it will rain. Maybe now, you are no so confident about your bet on A. Your intuition said now that the chance for B to win have significantly increased.
+Let's consider a coin tossed several times and we count the number of heads and tails.
 
-Calculating a probablity A based on knowing a fact B is close to conditional probabilities:
+Frequentist probabilities are usually answering this kind of questions: 
+"What is the probability of 4 heads out of 9 tosses(D) given the fairness of coin (θ)?"
 
-p(B|A) = p(A∩B) / p(A) or the other way around p(A|B) = p(B|A) x p(A) /p(B)
+Bayesian statistics will prefer to answer to this kind of questions:
+Given an outcome (D) what is the probability of coin being fair (θ=0.5) ?
 
-Bayesian statistics is based on conditional probabilities.
+To answer this question, the Bayesian are using the following information:
+  - The prior (actual belief): how much do we consider the coin being fair depending of what I already know about this coin ?
+  - The new evidence: the probability of the data weighted by how strongly we believe in them (for example we get the serie of 4 heads out of 9 tosses)
 
+They obtain from these information:
+  - The posterior (belief): how much we consider the coin being faire after seeing the new evidence taking into account our previous belief about the coin ?
 
+This can be sum up with the following formula (Bayes theorem):
+P(θ|D)=(P(D|θ) X P(θ))/P(D), with
+  - θ the fairness of the coin (parameter)
+  - D the number of heads obtained 
+  - p(D): the evidence
+  - p(θ): the prior
+  - p(D|θ): how likely is seeing D taking into account our actual belief of θ (likelyhood function)
+  - p(θ|D): the posterior
+
+### BPR approach
 
 ## Application to Magic the Gathering
 
