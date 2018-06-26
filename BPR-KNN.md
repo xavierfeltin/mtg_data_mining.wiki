@@ -6,6 +6,18 @@ It is generic since it is not dependent to a particular model, such as k-nearest
 The criterion is derived from a Bayesian analysis of the personalized ranking problem.
 
 ## Approach
+### A bit about [Bayesian statistics](https://www.analyticsvidhya.com/blog/2016/06/bayesian-statistics-beginners-simple-english/)
+Bayesian statistics is a tool to update their beliefs upon new evidence. 
+
+A common example to illustrate: two teams A and B are facing each other in a match. A won already 4 times over B. B won only one time. If you bet on a team, you will probably bet on A. Now, the only time B won, it was raining. Moreover, the weathercaster said tomorrow for the new match between A and B, it will rain. Maybe now, you are no so confident about your bet on A. Your intuition said now that the chance for B to win have significantly increased.
+
+Calculating a probablity A based on knowing a fact B is close to conditional probabilities:
+
+p(B|A) = p(A∩B) / p(A) or the other way around p(A|B) = p(B|A) x p(A) /p(B)
+
+Bayesian statistics is based on conditional probabilities.
+
+
 
 ## Application to Magic the Gathering
 
