@@ -34,29 +34,29 @@ P(θ|D)=(P(D|θ) X P(θ))/P(D), with
   - p(θ|D): our new belief about the fairness of the coin (the posterior)
 
 ### BPR approach
-Personalized ranking tries to rank for a user the items that will be the most interesting for him. This criterion is agnostif of the model used to compute the preference between two items.
+For a recommendation model, the BPR criterion search to maximize the belief of this model ranking two items i and j taking into account a succession of new evidences. 
+
+BPR criterion is agnostic of the model used to determine the preference between two items.
 
 The BPR approach tries to solve this problem with Bayesian statistics:
 P(θ|D)=(P(D|θ) X P(θ))/P(D), with:
   - θ: model parameter
-  - D: the user preference between item i and j
-  - p(θ): current belief (prior)
-  - p(D): probability to have event D
-  - p(D|θ): the likelyhood function of i preferred over j function of our current belief of θ
-  - p(θ|D): the new belief (posterior)
+  - D: a new evidence about the user's item preferences
+  - p(θ): current belief on the ranking capabilities of the model (prior)
+  - p(D): probability to meet the new evidence ( D )
+  - p(D|θ): the likelyhood function of i being preferred over j depending of our current belief of the recommendation model
+  - p(θ|D): the new belief on the model (posterior)
 
-The approach searches to maximise the posterior p(θ|D), that is to say to maximize the belief of item i to be preferred over item j (ranking). To do so, the approach searches to optimize the parameter θ.
+As said before, the BPR-criterion searches to maximise the belief on the ranking possibility of the recommendation model, that is to say the posterior p(θ|D). To do so, the BPR approach tries to optimize the model's parameter θ.
 
-For this, the implicit feedbacks of a user are used (for example his purchase history or navigation history). An item i is said to be preferred over an item j, if the user has already consulted i but not j.
+For this, the implicit feedbacks of a user are used (for example his purchase history or navigation history) as new evidences. 
 
-There is no particular preferences between two items already seen, or between two items not seen by the user.
+An item i is said to be preferred over an item j, if the user has already consulted i but not j. There is no particular preferences between two items already seen, or between two items not seen by the user.
 
-From this, the approach uses a triplet (user,item_i,item_j) (with item_i preferred to item_j) to update the belief of our ranking operation. 
+To maximize the criterion, the publication suggests to use [Stochastic Gradient Descent (SGD)](https://www.quora.com/Whats-the-difference-between-gradient-descent-and-stochastic-gradient-descent).
 
-For each triplet from the user's implicit feedbacks ( D ), the training algorithm will determine:
-  - The probability to see the item_i preferered over the item_j ( p(D) )
-  - The likely probability of the item_i preferered over the item_j taking into account the current belief on the ranking function ( p(D|θ) )
-  - The new belief on the ranking function ( p(θ|D) )
+### BPR used for k-nearest-neighbors (KNN)
+
 
 ## Application to Magic the Gathering
 
