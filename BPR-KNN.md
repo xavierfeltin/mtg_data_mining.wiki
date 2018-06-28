@@ -56,7 +56,18 @@ An item i is said to be preferred over an item j, if the user has already consul
 To maximize the criterion, the publication suggests to use [Stochastic Gradient Descent (SGD)](https://www.quora.com/Whats-the-difference-between-gradient-descent-and-stochastic-gradient-descent).
 
 ### BPR used for k-nearest-neighbors (KNN)
+As said earlier, BPR critierion is model agnostic. In this study, we use the KNN model with BPR.
 
+KNN is [based on a squared matrix](https://github.com/xavierfeltin/mtg_data_mining/wiki/ItemKNN) C which the size is the number of items in the catalog. The matrix values are usually computed with cosine similarities between two items.
+
+In BPR, this matrix C is the parameter θ described earlier. During the training to maximize the BPR posterior, the matrix C learn the successive comparisons of item i and j. At the end of the training process, the matrix C will contain the coefficients that will be used to make the top N recommendations.
+
+The coefficients instead of being computed with cosine similarities, they are learned through training when optimizing the BPR posterior.
+
+### Learning improvments
+To improve the convergence and the results, two improvements are implemented:
+  - Decay of the learning parameters: it reduces the gradient's step when the results tend to stabilize to avoid missing the optima. The approach implemented multiply the learning rate by a decay factor when the results are stabilizing after a period of N epochs.
+  - Momentum: it helps the gradient's vector to move in the correct direction helping to converge faster. The gradient remembers its previous step. When it reaches a local minima or a plateau (gradient of 0) and it does not the correct direction anymore, this previous step will help the gradient to move forward.
 
 ## Application to Magic the Gathering
 
