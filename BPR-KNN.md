@@ -84,7 +84,7 @@ Thus, during the training process to maximize the BPR posterior, the matrix C le
 
 The BPR criterion will be maximised with the decks of a particular mode and color. A card of each deck has been removed to form the testing set. The remaining cards of the decks are composing the training set.
 
-To be consistent with the KNN model, the indicators used to measure the performance of this BPR-KNN model are the [Hit Rate (HR) and the Average Reciprocal Hit Rank (ARHR)](https://github.com/xavierfeltin/mtg_data_mining/wiki/ItemKNN).
+To be consistent with the KNN model, the indicators used to measure the performance of this BPR-KNN model are the [Hit Rate (HR) and the Average Reciprocal Hit Rank (ARHR)](https://github.com/xavierfeltin/mtg_data_mining/wiki/ItemKNN#validation-and-indicators).
 
 The training is stopped when these two indicators had converged or if the maximum of iterations has been reached.
 
