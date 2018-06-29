@@ -132,15 +132,15 @@ ARHR of each model against all studied data sets with 95% of confidence:
 | Mode | Color | BPR-KNN | ItemKNN | Mean difference |
 | ------------- | ------------- | ------------- |------------- |------------- |
 | | | |D,S| |
-|Legacy |Blue Black Red | | | |
-|Legacy |White Blue Black Green | | | |
+|Legacy |Blue Black Red |**0.528** |0.475 |0.053 |
+|Legacy |White Blue Black Green |**0.487** |0.448 |0.04 |
 |Legacy |Blue Black Red Green | | | |
-|Legacy |White Blue Black Red Green | | | |
-|Pauper |Red | | | |
-|Pauper |White Blue Black Red Green | | | |
-|Commander |Red | | | |
-|Commander |Blue Black Red | | | |
-|Commander |White Blue Black Green | | | |
+|Legacy |White Blue Black Red Green |0.553 |0.548 |.006 |
+|Pauper |Red |**0.732** |0.623 |0.109 |
+|Pauper |White Blue Black Red Green |**0.551** |0.49 |0.061 |
+|Commander |Red |**0.286** |0.211 |0.074 |
+|Commander |Blue Black Red |**0.445** |0.228 |0.218 |
+|Commander |White Blue Black Green |**0.515** |0.267 |0.247 |
 |Vintage |White Blue Black Red Green | | | |
 
 
