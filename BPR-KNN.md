@@ -151,7 +151,21 @@ In yellow, the cards already selected by the player to build his deck.
 We are expecting some of the other cards in the top 10 recommendations made by the model.  
 ![Example deck](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/recommendations_deck_cosine_model.png)
 
+The top 10 recommendations made by the model are as follows:
+(_in bold recommended cards matching the original deck_)
 
+| Ranking | Multiverseid | Card's name |
+| ------------- | ------------- | ------------- |
+| 1 | | |
+| 2 | | |
+| 3 | | |
+| 4 | | |
+| 5 | | |
+| 6 | | |
+| 7 | | |
+| 8 | | |
+| 9 | | |
+|10| | |
 
 ## Conclusion
 
