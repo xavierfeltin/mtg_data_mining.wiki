@@ -89,6 +89,39 @@ To be consistent with the KNN model, the indicators used to measure the performa
 The training is stopped when these two indicators had converged or if the maximum of iterations has been reached.
 
 ## Comparison of models
+The BPR-KNN is compared with the developped previously ItemmKNN approach. The ItemKNN is based on cosine similarity and is using with rows and coefficients normalization.
+
+The different BPR-KNN's parameter values were obtained experimentally by trying to maximise HR and ARHR on Commander and Legacy decks. The BPR_KNN model is configured as follows:
+  - BPR-KNN parameters:
+    - lambda for positive items: 0.01
+    - lambda for negative items: 0.005
+  - Hyper parameters for training:
+    - batch size: 100
+    - initial learning_rate: 0.1
+    - minimal learning rate: 0.025
+    - learning rate decay: 0.5
+    - maximum number of epochs: 200 
+    - number of epochs to detect stagnation: 20
+
+The values of the HR and ARHR indicators used to compare the different models between them are the mean over 20 runs. At each run, different random training and testing sets are created.
+
+To measure the significance at 95% of the difference of performance between two models, the [paired t-test](www.statstutor.ac.uk/resources/uploaded/paired-t-test.pdf) has been applied with a [Bonferroni correction](http://hamelg.blogspot.com/2015/11/python-for-data-analysis-part-16_23.html).
+
+The information about the decks used to make this study are available on the [ItemKNN](https://github.com/xavierfeltin/mtg_data_mining/wiki/ItemKNN#results).
+
+HR of each model against all studied data sets with 95% of confidence:
+(_in bold the best scores at 95% of confidence_)
+
+| Mode | Color | BPR-KNN | ItemKNN | Mean difference |
+| ------------- | ------------- | ------------- |------------- |------------- |
+| | | |D,S| |
+|Legacy |Blue Black Red |**0,742**|**0,742**|0,702|**0,746**|**0,745**|0,214|0,272|
+|Legacy  |White Blue Black Red Green  |**0,718**|**0,719**|0,701|**0,718**|**0,722**|0,359|0,441|
+| | |0,663|0,663|0,654|**0,677**|**0,674**|0,129|0,193|
+| | |**0,882**|**0,885**|**0,88**|**0,881**|**0,882**|0,419|0,533|
+| | |0,687|**0,701**|0,638|0,686|**0,704**|0,211|0,306|
+| | |**0,48**|0,464|0,438|**0,472**|0,462|0,013|0,022|
+| | |**0,74**|**0,735**|0,694|0,714|0,713|0,01|0,014|
 
 ## Conclusion
 
