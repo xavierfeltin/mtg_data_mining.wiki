@@ -115,13 +115,37 @@ HR of each model against all studied data sets with 95% of confidence:
 | Mode | Color | BPR-KNN | ItemKNN | Mean difference |
 | ------------- | ------------- | ------------- |------------- |------------- |
 | | | |D,S| |
-|Legacy |Blue Black Red |**0,742**|**0,742**|0,702|**0,746**|**0,745**|0,214|0,272|
-|Legacy  |White Blue Black Red Green  |**0,718**|**0,719**|0,701|**0,718**|**0,722**|0,359|0,441|
-| | |0,663|0,663|0,654|**0,677**|**0,674**|0,129|0,193|
-| | |**0,882**|**0,885**|**0,88**|**0,881**|**0,882**|0,419|0,533|
-| | |0,687|**0,701**|0,638|0,686|**0,704**|0,211|0,306|
-| | |**0,48**|0,464|0,438|**0,472**|0,462|0,013|0,022|
-| | |**0,74**|**0,735**|0,694|0,714|0,713|0,01|0,014|
+|Legacy |Blue Black Red |**0.723** |0.641 |0.083 |
+|Legacy |White Blue Black Green |**0.683** |0.602 |0.081 |
+|Legacy |Blue Black Red Green | | | |
+|Legacy |White Blue Black Red Green |**0.724** |0.684 |0.04 |
+|Pauper |Red |0.875 |0.864 |0.011 |
+|Pauper |White Blue Black Red Green |**0.723** |0.647 |0.076 |
+|Commander |Red |**0.455** |0.334 |0.121 |
+|Commander |Blue Black Red |**0.607** |0.396 |0.211 |
+|Commander |White Blue Black Green |**0.668** |0.444 |0.223 |
+|Vintage |White Blue Black Red Green | | | |
+
+ARHR of each model against all studied data sets with 95% of confidence:
+(_in bold the best scores at 95% of confidence_)
+
+| Mode | Color | BPR-KNN | ItemKNN | Mean difference |
+| ------------- | ------------- | ------------- |------------- |------------- |
+| | | |D,S| |
+|Legacy |Blue Black Red | | | |
+|Legacy |White Blue Black Green | | | |
+|Legacy |Blue Black Red Green | | | |
+|Legacy |White Blue Black Red Green | | | |
+|Pauper |Red | | | |
+|Pauper |White Blue Black Red Green | | | |
+|Commander |Red | | | |
+|Commander |Blue Black Red | | | |
+|Commander |White Blue Black Green | | | |
+|Vintage |White Blue Black Red Green | | | |
+
+
+
+
 
 ## Conclusion
 
