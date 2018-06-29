@@ -143,7 +143,13 @@ ARHR of each model against all studied data sets with 95% of confidence:
 |Commander |White Blue Black Green |**0.515** |0.267 |0.247 |
 |Vintage |White Blue Black Red Green | | | |
 
+## [Recommendation Results](https://github.com/xavierfeltin/mtg_data_mining/wiki/ItemKNN#recommendation-results)Let's take again the example of the deck from [deckstat.net](https://deckstats.net/decks/629/1008688-czech-pile/en) website.
 
+The recommendations are this time made by the BPR-KNN model.
+
+In yellow, the cards already selected by the player to build his deck.
+We are expecting some of the other cards in the top 10 recommendations made by the model.  
+![Example deck](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/recommendations_deck_cosine_model.png)
 
 
 
