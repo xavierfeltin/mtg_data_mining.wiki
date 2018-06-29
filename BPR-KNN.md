@@ -135,7 +135,7 @@ ARHR of each model against all studied data sets with 95% of confidence:
 |Legacy |Blue Black Red |**0.528** |0.475 |0.053 |
 |Legacy |White Blue Black Green |**0.487** |0.448 |0.04 |
 |Legacy |Blue Black Red Green | | | |
-|Legacy |White Blue Black Red Green |0.553 |0.548 |.006 |
+|Legacy |White Blue Black Red Green |0.553 |0.548 |0.006 |
 |Pauper |Red |**0.732** |0.623 |0.109 |
 |Pauper |White Blue Black Red Green |**0.551** |0.49 |0.061 |
 |Commander |Red |**0.286** |0.211 |0.074 |
