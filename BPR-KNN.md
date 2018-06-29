@@ -117,14 +117,14 @@ HR of each model against all studied data sets with 95% of confidence:
 | | | |D,S| |
 |Legacy |Blue Black Red |**0.723** |0.641 |0.083 |
 |Legacy |White Blue Black Green |**0.683** |0.602 |0.081 |
-|Legacy |Blue Black Red Green | | | |
+|Legacy |Blue Black Red Green |**0.774** |0.749 | 0.025|
 |Legacy |White Blue Black Red Green |**0.724** |0.684 |0.04 |
 |Pauper |Red |0.875 |0.864 |0.011 |
 |Pauper |White Blue Black Red Green |**0.723** |0.647 |0.076 |
 |Commander |Red |**0.455** |0.334 |0.121 |
 |Commander |Blue Black Red |**0.607** |0.396 |0.211 |
 |Commander |White Blue Black Green |**0.668** |0.444 |0.223 |
-|Vintage |White Blue Black Red Green | | | |
+|Vintage |White Blue Black Red Green |0.679 |0.674 |0.005 |
 
 ARHR of each model against all studied data sets with 95% of confidence:
 (_in bold the best scores at 95% of confidence_)
@@ -134,14 +134,14 @@ ARHR of each model against all studied data sets with 95% of confidence:
 | | | |D,S| |
 |Legacy |Blue Black Red |**0.528** |0.475 |0.053 |
 |Legacy |White Blue Black Green |**0.487** |0.448 |0.04 |
-|Legacy |Blue Black Red Green | | | |
+|Legacy |Blue Black Red Green |**0.602** |0.506 |0.096 |
 |Legacy |White Blue Black Red Green |0.553 |0.548 |0.006 |
 |Pauper |Red |**0.732** |0.623 |0.109 |
 |Pauper |White Blue Black Red Green |**0.551** |0.49 |0.061 |
 |Commander |Red |**0.286** |0.211 |0.074 |
 |Commander |Blue Black Red |**0.445** |0.228 |0.218 |
 |Commander |White Blue Black Green |**0.515** |0.267 |0.247 |
-|Vintage |White Blue Black Red Green | | | |
+|Vintage |White Blue Black Red Green |**0.523** |0.494 |0.029 |
 
 ## [Recommendation Results](https://github.com/xavierfeltin/mtg_data_mining/wiki/ItemKNN#recommendation-results)
 
