@@ -143,6 +143,12 @@ ARHR of each model against all studied data sets with 95% of confidence:
 |Commander |White Blue Black Green |**0.515** |0.267 |0.247 |
 |Vintage |White Blue Black Red Green |**0.523** |0.494 |0.029 |
 
+BPR-KNN models show globally a clear improvement over ItemKNN model. The improvements are as much as in the number of items predicted as in the ranking of these recommendations.
+
+The calculation of cosine similarity is a direct calculation without any optimization. It is faster and gives already relevant trends.
+
+Using an optimization criterion dedicated to ranking is a step forward to modelize how items may be ranked to each other depending of the user preferences. Except in one specific configuration (Legacy - 5 colors), the indicators of the remaining configurations increase from 2% to 24%.
+
 ## [Recommendation Results](https://github.com/xavierfeltin/mtg_data_mining/wiki/ItemKNN#recommendation-results)
 
 Let's take again the example of the deck from [deckstat.net](https://deckstats.net/decks/629/1008688-czech-pile/en) website.
@@ -158,16 +164,19 @@ The top 10 recommendations made by the model are as follows:
 
 | Ranking | Multiverseid | Card's name |
 | ------------- | ------------- | ------------- |
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-|10| | |
+| **1** |**886** |**Underground Sea** |
+| **2** |**887** |**Volcanic Island** |
+| **3** |**884** |**Tropical Island** |
+| **4** |**190393** |**Scalding Tarn** |
+| 5 |228255 |Flusterstorm |
+| **6** |**386627** |**Polluted Delta** |
+| 7 |233041 |Surgical Extraction |
+| 8 |376559 |Toxic Deluge |
+| 9 |190413 |Misty Rainforest |
+|10|814 |Red Elemental Blast |
+
+In green, the recommendations matching the original deck: 
+![Results](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/results_recommendations_deck_bpr_knn.png)
 
 ## Conclusion
 
