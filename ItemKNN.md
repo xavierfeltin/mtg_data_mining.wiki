@@ -249,7 +249,7 @@ It is necessary to be careful with the data used to train the model since they n
 
 In a production environment, the recommendation algorithm needs to be improved (lighter data structure, cython, ...) for models with more cards (above 1500/2000 cards) since it can take a few seconds to process.
 
-The surprise came from the performance of the cosine similarity model cmpared to the probability based model. This can be partially explained with the binary format of the data (selected / not selected) and the standards (number of cards per deck).
+The surprise came from the performance of the cosine similarity model compared to the probability based model. This can be partially explained with the binary format of the data (selected / not selected) and the standards (number of cards per deck).
 
 Other models exist, it will be interesting to know what data they will be able to dig and process, and how they will perform.
 
