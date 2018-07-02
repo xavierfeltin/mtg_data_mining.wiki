@@ -184,6 +184,15 @@ The cards recommended instead of "Hydroblast" (blue counter spell) and "Bayou" (
 ![Other results](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/other_results_recommendations_deck_bpr_knn_model.png)
 
 ## Conclusion
+This approach provides better results than the ItemKNN one based on HR and ARHR indicators. The ranking criterion based on Bayesian statistics is performing great for cards selection. 
+
+Since there is an optimization step, the required processing time is larger than for ItemKNN. It is necessary to remain careful with the hyper-parameters used to tune the model. The values used for this project with a small number of decks may not be adequate for bigger data sets.
+
+The architecture to use this approach in a real website remains the same as for ItemKNN. You may choose to predict on the server or the client side. 
+
+If the predictions are taking place on the client side, there may be a difficulty to send all the coefficients by Json (for 600 cards, there is a matrix of 600x600 floats to send). With some math and the original publication, you may factorize the coefficient matrix to send fewer coefficients but there is an additional step to rebuild the matrix.
+
+An interesting add-on to ItemKNN and BPR-KNN may be for a set of selected cards to identify which ones are contributing for each of the N recommendations given by the model. This should allow to add information on the recommendations such as: "Misty rainforest has been recommended since you selected in your deck XXXXX card and XXXXX card"
 
 ## Webography
 ### Publication
