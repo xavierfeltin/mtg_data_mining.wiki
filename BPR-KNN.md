@@ -178,9 +178,7 @@ The top 10 recommendations made by the model are as follows:
 In green, the recommendations matching the original deck: 
 ![Results](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/results_recommendations_deck_bpr_knn.png)
 
-Compared to [ItemKNN results](https://github.com/xavierfeltin/mtg_data_mining/wiki/ItemKNN#recommendation-results), the recommended cards are recommended sooner (1st to 6th rank against 2nd to 8th rank). However, in this case the card "Badlands" is not recommended. From my point of view, it is not an issue since: 
-  - The model is suggesting relevant cards compared to the already selected cards (essentially Lands and Spells)
-  - The results are consistent with the ItemKNN model
+Compared to [ItemKNN results](https://github.com/xavierfeltin/mtg_data_mining/wiki/ItemKNN#recommendation-results), the recommended cards are recommended sooner (1st to 6th rank against 2nd to 8th rank).
 
 The other recommended cards are slightly different. Flusterstorm (1st to 5th rank) and Toxic Deluge (5th to 8th rank) are still recommended. 
 
