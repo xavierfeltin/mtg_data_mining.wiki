@@ -33,7 +33,7 @@ P(θ|D)=(P(D|θ) X P(θ))/P(D), with
   - p(D|θ): how likely is seeing D taking into account our actual belief of θ (likelyhood function)
   - p(θ|D): our new belief about the fairness of the coin (the posterior)
 
-### BPR approach
+### [BPR Approach](https://arxiv.org/ftp/arxiv/papers/1205/1205.2618.pdf)
 For a recommendation model, the BPR criterion search to maximize the belief of this model ranking two items i and j taking into account a succession of new evidences. 
 
 BPR criterion is agnostic of the model used to determine the preference between two items.
