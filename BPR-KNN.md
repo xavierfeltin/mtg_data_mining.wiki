@@ -71,8 +71,8 @@ The coefficients instead of being computed with cosine similarities, they are le
 
 ### Learning Improvements
 To improve the convergence's speed and the quality of the results, two improvements for the stochastic gradient descent are implemented:
-  - **Decay of the learning parameters**: it reduces the gradient's step when the results tend to stabilize to avoid missing the optima. The approach implemented multiply the learning rate by a decay factor when the results are stabilizing after a period of N epochs.
-  - **Momentum**: it helps the gradient's vector to move in the correct direction helping to converge faster. The gradient remembers its previous step. When it reaches a local minima or a plateau (gradient of 0) and it does not the correct direction anymore, this previous step will help the gradient to move forward.
+  - **[Decay of the learning rate](https://towardsdatascience.com/learning-rate-schedules-and-adaptive-learning-rate-methods-for-deep-learning-2c8f433990d1)**: it reduces the gradient's step when the results tend to stabilize to avoid missing the optima. The approach implemented multiply the learning rate by a decay factor when the results are stabilizing after a period of N epochs.
+  - **[Momentum](https://towardsdatascience.com/stochastic-gradient-descent-with-momentum-a84097641a5d)**: it helps the gradient's vector to move in the correct direction helping to converge faster. The gradient remembers its previous step. When it reaches a local minima or a plateau (gradient of 0) and it does not the correct direction anymore, this previous step will help the gradient to move forward.
 
 ## Application to Magic the Gathering
 In the context of this project, for a mode and a color there is a list of existing decks. These decks match the implicit feedbacks of a user described in the publication.
@@ -211,6 +211,7 @@ An interesting add-on to ItemKNN and BPR-KNN may be for a set of selected cards 
   - [Video on learning recommenders](https://www.coursera.org/lecture/matrix-factorization/learning-recommenders-O9SuN)
   - [Difference between Gradient and Stochastic Gradient](https://www.quora.com/Whats-the-difference-between-gradient-descent-and-stochastic-gradient-descent)
   - [Stochastic Gradient with momentum](https://towardsdatascience.com/stochastic-gradient-descent-with-momentum-a84097641a5d)
+  - [Learning Rate Schedules and Adaptive Learning Rate Methods for Deep Learning](https://towardsdatascience.com/learning-rate-schedules-and-adaptive-learning-rate-methods-for-deep-learning-2c8f433990d1)
 
 ### Implementation
   - [Example of implementation of BPR-KNN (in Python)](https://github.com/JingzheSun/Recommender_System_Adaptive_KNN)
