@@ -188,7 +188,7 @@ The cards recommended instead of "Hydroblast" (blue counter spell) and "Bayou" (
 ![Other results](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/other_results_recommendations_deck_bpr_knn_model.png)
 
 ## Conclusion
-This approach provides better results than the ItemKNN one based on HR and ARHR indicators. The ranking criterion based on Bayesian statistics is performing great for cards selection. 
+The BPR-KNN approach provides better results than the ItemKNN one based on HR and ARHR indicators. The ranking criterion based on Bayesian statistics is performing great for cards selection. 
 
 Since there is an optimization step, the required processing time is larger than for ItemKNN. It is necessary to remain careful with the hyper-parameters used to tune the model. The values used for this project with a small number of decks may not be adequate for bigger data sets.
 
