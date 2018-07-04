@@ -69,7 +69,7 @@ At the end of the training process, the matrix C will contain the coefficients t
 
 The coefficients instead of being computed with cosine similarities, they are learned through training when optimizing the BPR posterior.
 
-### Learning improvments
+### Learning Improvements
 To improve the convergence's speed and the quality of the results, two improvements for the stochastic gradient descent are implemented:
   - **Decay of the learning parameters**: it reduces the gradient's step when the results tend to stabilize to avoid missing the optima. The approach implemented multiply the learning rate by a decay factor when the results are stabilizing after a period of N epochs.
   - **Momentum**: it helps the gradient's vector to move in the correct direction helping to converge faster. The gradient remembers its previous step. When it reaches a local minima or a plateau (gradient of 0) and it does not the correct direction anymore, this previous step will help the gradient to move forward.
