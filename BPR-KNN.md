@@ -194,7 +194,7 @@ Since there is an optimization step, the required processing time is larger than
 
 The architecture to use this approach in a real website remains the same as for ItemKNN. You may choose to predict on the server or the client side. 
 
-If the predictions are taking place on the client side, there may be a difficulty to send all the coefficients by Json (for 600 cards, there is a matrix of 600x600 floats to send). With some math and the original publication, you may factorize the coefficient matrix to send fewer coefficients but there is an additional step to rebuild the matrix.
+If the predictions are taking place on the client side, there may be a difficulty to send all the coefficients by JSON (for 600 cards, there is a matrix of 600x600 floats to send). With some math and the original publication, you may factorize the coefficient matrix to send fewer coefficients but there is an additional step to rebuild the matrix.
 
 An interesting add-on to ItemKNN and BPR-KNN may be for a set of selected cards to identify which ones are contributing for each of the N recommendations given by the model. This should allow to add information on the recommendations such as: "Misty rainforest has been recommended since you selected in your deck XXXXX card and XXXXX card"
 
