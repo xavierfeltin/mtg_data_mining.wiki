@@ -47,11 +47,11 @@ The decks are divided as follow:
 | Black Red | **17**| 193 | **22** | 337 | **7** |
 | Black White | 53 | 160 | 89  | 172 | 0 |
 | Blue Green | **7** | 0 | 103 | 80 | 0 |
-| Blue Red | 104 | 18 | 629 | 80 | 36 |
+| Blue Red | 104 | **18** | 629 | 80 | 36 |
 | Blue White | 145 | 32 | 129 | 393 | 135 |
 | Green Red | **13** | **7** | 188 | 144 | 0 |
 | Green White | 49 | **21** | 57  | 129 | **3** |
-| Red White | **23**| 19  | 104 | 52 | **5** |
+| Red White | **23**| **19**  | 104 | 52 | **5** |
 | Black Blue Green | 301 | 350 | **29** | 215 | 115 |
 | Black Blue Red | 338 | 332 | 162 | 417 | 96 |
 | Black Blue White | **16**| 184 | **22** | 185 | **24** |
