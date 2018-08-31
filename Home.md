@@ -10,8 +10,6 @@
     - Based on [cards selection](https://github.com/xavierfeltin/mtg_data_mining/wiki/Card-selection): 
       - [Association Rules](https://github.com/xavierfeltin/mtg_data_mining/wiki/Association-Rules)
       - [Collaborative Filtering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Collaborative-Filtering)
-  - [Proof of concept](https://github.com/xavierfeltin/mtg_data_mining/wiki/Proof-of-concept)
-  - [Reproducing the results](https://github.com/xavierfeltin/mtg_data_mining/wiki/Reproducing-the-results)
   - [Conclusion and openings](https://github.com/xavierfeltin/mtg_data_mining/wiki/Conclusion-and-openings)
 
 ## Part 2: deck recommendations
@@ -19,3 +17,7 @@
   - Approaches
     - [Item k-nearest-neighbors](https://github.com/xavierfeltin/mtg_data_mining/wiki/ItemKNN) (ItemKNN)
     - [Bayesian Personalized Ranking](https://github.com/xavierfeltin/mtg_data_mining/wiki/BPR-KNN) (BPR-KNN)
+
+## Part 3: results
+  - [Proof of concept](https://github.com/xavierfeltin/mtg_data_mining/wiki/Proof-of-concept)
+  - [Reproducing the results](https://github.com/xavierfeltin/mtg_data_mining/wiki/Reproducing-the-results)
