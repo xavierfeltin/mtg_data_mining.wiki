@@ -1,25 +1,33 @@
 # Proof of concept (POC)
-This POC aims to demonstrate the interest of this research around [Latent Semantic Analysis](https://github.com/xavierfeltin/mtg_data_mining/wiki/Latent-Semantic-Analysis) and [Collaborative Filtering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Collaborative-Filtering) applied to the card game [Magic the Gathering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Magic-the-gathering).
+This POC aims to demonstrate the interest of this research around [Latent Semantic Analysis](https://github.com/xavierfeltin/mtg_data_mining/wiki/Latent-Semantic-Analysis), [Collaborative Filtering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Collaborative-Filtering) and [TopN recommendations](https://github.com/xavierfeltin/mtg_data_mining/wiki/Deck-recommendations) applied to the cards game [Magic the Gathering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Magic-the-gathering).
 
 The POC is available here: [https://xavierfeltin.github.io/mtg_data_mining/](https://xavierfeltin.github.io/mtg_data_mining/)
 
-## Structure of the application
-The application is divided into parts the index page and the recommendation page.
+## Structure of the interface
+The interface is divided into three parts:
+  - Left side: user deck with its configuration and the cards that the user has selected
+  - Right side: the main part displaying the available cards, the recommendations, ...
+  - Top: the navigation around the cards catalog, the decks visualizer and the form to create a new deck
 
-### Welcome page (index)
- The welcome page which indexes all the cards available. The user has the possibility to filter by color (black, blue, ...) and type (creature, enchantment, ...). The application offers the possibility to search by card name or a part of the name (ex: "nalaar" to find the cards "Pia Nalaar", "Pia and Kiran Nalaar" and "Chandra Nalaar"). 
-![Index page](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/web_visu_index_page.png)
+## Main functionalities
+### Create and manage a deck
+The user can select the colors and the game mode in which for his deck. The new deck will be empty when created.
+The creation of a new deck will replace the existing one.
 
-### Recommendation page
-The recommendation page containing the [recommendations]([recommendation](https://github.com/xavierfeltin/mtg_data_mining/wiki/Project)) for a card selected from the welcome page (or on the recommendation page). This page displays two kind of recommendations:
-  - By text by analysing the content of the cards through the [Latent Semantic Analysis](https://github.com/xavierfeltin/mtg_data_mining/wiki/Latent-Semantic-Analysis) approach
-  - By item selected in the decks obtained through the [Collaborative Filtering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Collaborative-Filtering) approach (and completed with the LSA approach)
+### Get recommendations based on a card's information
+When the user is visualizing a card details, the application displays recommendations based on the similarity of their content (color, cost, description, ...) with the consulted card. ([Latent Semantic Analysis](https://github.com/xavierfeltin/mtg_data_mining/wiki/Latent-Semantic-Analysis))
 
-The text recommendations are computed from all the cards available in the test set (around 5500 cards).
-![Text recommendations](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/web_visu_index_text_recommendation_page.png)
+### Get recommendations based on a card use in previous games
+When the user is visualizing a card details, the application displays recommendations based on how often they have been played in previous games with the consulted card. ([Collaborative Filtering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Collaborative-Filtering))
 
-The item recommendations are computed by mode (commander, legacy, ...) and by color of decks since the choices and the strategies made by the players differs greatly depending of these two factors.
-![Item recommendations](https://github.com/xavierfeltin/mtg_data_mining/blob/master/resources/wiki/web_visu_index_item_recommendation_page.png)
+### Get recommendations based on the cards selected in the deck
+When the user is visualizing the cards available for the colors and mode matching his deck, the application displays recommendations based on how often they have been played in previous games with the cards selected in the deck. ([TopN recommendation using Bayesian Personalized Ranking](https://github.com/xavierfeltin/mtg_data_mining/wiki/BPR-KNN))
+
+### Visualize decks used in modelization
+The user can visualize the cards of all the decks used during the generation of the TopN model.
+
+All the recommendations are calculated in real time using the models coefficients loaded from JSON files.
+The models have been previously processed with the Python modules developed in this project.
 
 Even if [Association Rules](https://github.com/xavierfeltin/mtg_data_mining/wiki/Association-Rules) have been a subject of study, they are not exploited at the moment in this POC.
 
@@ -81,7 +89,9 @@ Most of the cards are present in less than 10% of the decks. Thus, 85-90% of the
 With this repartition, the collaborative filtering approach is meaningful since most of the cards have almost the same support across the database (see the [collaborative filtering](https://github.com/xavierfeltin/mtg_data_mining/wiki/Collaborative-Filtering) page for more information).
 
 ## Technical considerations
-All the data processing for this project has been done on my laptop. I did not use external ressources. The data were processed in 30 - 40mn by using 4 cores in parallel. However, the generation of results included some data sorting since the web application is not using a database for data storage (only a JSON file).
+All the data processing for this project has been done on my laptop. I did not use external ressources. The models (> 100) were processed in 30mn by using 6 cores in parallel.
+
+The web application is deployed on Github pages. As such, it does not have a back-end server. It relies only on JSON files for external data and Magic The Gathering web service for getting cards images.
 
 The use of a database will be helpful to develop more efficient sorting and filtering functionalities. For example, the website will not suggesst text recommendations for cards not matching the deck colors chosen by the player.
 
