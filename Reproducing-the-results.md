@@ -19,12 +19,12 @@
     - 5000 decks: use /data/decks_mtgdeck_net in the /collaborative_filtering/main_filtering.py file
   
 ## Generate the recommendations
-  - Execute python script to generate the recommendations (uses 4 cores for multiprocessing)
+  - Execute python script to generate the recommendations (uses 6 cores for multiprocessing)
 
-`python collaborative_filtering/main_filtering.py`  
+`python web_content_generator/main_content_generation.py`  
 
 ## Visualize the results
- - Copy similarities_multi.json into /magic_visu/src/assets/db_similarities_small.json
+ - Copy the generated json files from the folder web_content_generator\resources into the folder /magic_visu/src/assets
  - Start the magic_visu web application and open a new tab in the Web browser. In the folder /magic-visu:
 
 `ng serve --open`
